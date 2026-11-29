@@ -568,10 +568,10 @@
     "ayah_from": 108,
     "ayah_to": 108,
     "total_ayahs": 1,
-    "title_en": "Questioning the Prophet",
+    "title_en": "Questioning the Messenger inappropriately",
     "title_th": "การซักถามท่านรอซูลในทางที่ไม่เหมาะสม",
     "title_ms": "Pertanyaan melampau kepada Rasulullah s.a.w.",
-    "theme_en": "Questioning the Prophet",
+    "theme_en": "Questioning the Messenger inappropriately",
     "theme_th": "การซักถามและตั้งคำถามต่อท่านรอซูล",
     "theme_ms": "Larangan mengemukakan pertanyaan melampau kepada Rasulullah s.a.w."
   },
@@ -580,8 +580,8 @@
     "ayah_from": 109,
     "ayah_to": 109,
     "total_ayahs": 1,
-    "title_en": "Envy of Jews",
-    "title_th": "ความอิจฉาริษยาของชาวยิว",
+    "title_en": "Envy of the People of the Book",
+    "title_th": "ความอิจฉาริษยาของชาวคัมภีร์",
     "title_ms": "Sifat dengki Ahli Kitab",
     "theme_en": "Envy of Jews and Christian",
     "theme_th": "ความอิจฉาริษยาของชาวยิวและคริสต์ศาสนิกชน",
@@ -616,9 +616,9 @@
     "ayah_from": 113,
     "ayah_to": 113,
     "total_ayahs": 1,
-    "title_en": "Religious prejudice of the Jews",
-    "title_th": "อคติทางศาสนาของชาวยิว",
-    "title_ms": "Prasangka Keagamaan Orang Yahudi",
+    "title_en": "Religious prejudice of the Jews and Christians",
+    "title_th": "อคติทางศาสนาของชาวยิวและคริสเตียน",
+    "title_ms": "Prasangka Keagamaan Orang Yahudi dan Nasrani",
     "theme_en": "Religious prejudice of the Jews and the Christians",
     "theme_th": "อคติทางศาสนาของชาวยิวและคริสเตียน",
     "theme_ms": "Prasangka keagamaan antara orang Yahudi dan Nasrani"
@@ -664,12 +664,12 @@
     "ayah_from": 118,
     "ayah_to": 119,
     "total_ayahs": 2,
-    "title_en": "Al-Quran is the knowledge of truth",
-    "title_th": "อัลกุรอานคือความรู้แห่งสัจธรรม",
-    "title_ms": "Al-Quran Sumber Kebenaran",
-    "theme_en": "Al-Quran is the knowledge of truth",
-    "theme_th": "อัลกุรอานคือความรู้แห่งสัจธรรม",
-    "theme_ms": "Al-Quran diturunkan dengan kebenaran sebagai petunjuk"
+    "title_en": "Sending the Messenger with the Truth and Clear Signs",
+    "title_th": "การส่งท่านรอซูลมาพร้อมด้วยสัจธรรมและสัญญาณอันชัดแจ้ง",
+    "title_ms": "Pengutusan Rasul dengan Kebenaran dan Ayat yang Jelas",
+    "theme_en": "Making clear the signs for those certain in faith and sending the Messenger with the truth as bearer of glad tidings and warner",
+    "theme_th": "การแจกแจงสัญญาณอันชัดแจ้งและการส่งท่านรอซูลมาพร้อมด้วยสัจธรรม",
+    "theme_ms": "Penjelasan ayat-ayat Allah secara nyata dan pengutusan Rasul dengan kebenaran sebagai pembawa berita gembira dan pemberi amaran"
   },
   {
     "surah": 2,
@@ -1292,7 +1292,7 @@
     "title_th": "อย่าใช้คำสาบานในทางที่ผิด",
     "title_ms": "Larangan Menyalahgunakan Sumpah",
     "theme_en": "Do not misuse oaths taken in the name of Allah",
-    "theme_th": "อย่าใช้พระนามของอัลลอฮฺในการสาบานเพื่อกระทำความผิด",
+    "theme_th": "อย่าใช้พระนามของอัลลอฮฺในการสาบานเพื่อเป็นข้ออ้างไม่ทำความดี ความยำเกรง และการประนีประนอม",
     "theme_ms": "Jangan menjadikan nama Allah sebagai penghalang untuk berbuat baik dan bertakwa"
   },
   {
@@ -1601,7 +1601,7 @@
     "ayah_to": 266,
     "total_ayahs": 2,
     "title_en": "Charity vs Showing off",
-    "title_th": "การบริจาคทานเปรียบกับการโอ้อวด",
+    "title_th": "อุปมาผู้บริจาคทานเพื่อความพึงพอใจของอัลลอฮฺกับผู้ที่การงานสูญสลาย",
     "title_ms": "Perbandingan sedekah yang ikhlas dan riyak",
     "theme_en": "Charity vs Showing off",
     "theme_th": "การบริจาคทานเพื่อความโปรดปรานของอัลลอฮฺเทียบกับการบริจาคเพื่อโอ้อวด",
@@ -1675,8 +1675,8 @@
     "title_en": "All debt transactions must be written down",
     "title_th": "ธุรกรรมหนี้สินและธุรกิจจะต้องถูกบันทึกเป็นลายลักษณ์อักษร",
     "title_ms": "Peraturan mencatat hutang dan saksi",
-    "theme_en": "All business dealings must be reduced to writing and Witnesses are required in all major business transactions",
-    "theme_th": "ธุรกรรมทางธุรกิจทั้งหมดจะต้องถูกบันทึกเป็นลายลักษณ์อักษร และจำเป็นต้องมีพยานในธุรกรรมทางธุรกิจรายใหญ่ทุกรายการ",
+    "theme_en": "Debt contracts for a specified term must be written down and witnesses should be taken in transactions",
+    "theme_th": "การทำสัญญาหนี้สินที่ระบุเวลาชำระจะต้องบันทึกเป็นลายลักษณ์อักษร และให้มีพยานในการทำสัญญาและซื้อขาย",
     "theme_ms": "Panduan urus niaga, perintah menulis perjanjian hutang dan keperluan mengadakan saksi"
   },
   {
@@ -2116,12 +2116,12 @@
     "ayah_from": 116,
     "ayah_to": 120,
     "total_ayahs": 5,
-    "title_en": "Hypocritical charity",
-    "title_th": "การบริจาคทานของผู้กลับกลอก",
-    "title_ms": "Amalan golongan munafik",
-    "theme_en": "Hypocritical charity and Intimate friendship should be only with the believers",
-    "theme_th": "การบริจาคทานของบรรดาผู้กลับกลอก และมิตรภาพที่สนิทสนมควรมีแต่บรรดาผู้ศรัทธาเท่านั้น",
-    "theme_ms": "Sifat derma golongan munafik serta amaran agar menjadikan persahabatan yang akrab hanya dengan orang-orang yang beriman."
+    "title_en": "Disbelievers' Futile Wealth and Warning Against Non-Believing Confidants",
+    "title_th": "ทรัพย์สินและการบริจาคของผู้ปฏิเสธศรัทธา และคำเตือนเรื่องการคบมิตรสนิทนอกกลุ่มผู้ศรัทธา",
+    "title_ms": "Harta golongan kafir yang sia-sia dan larangan mengambil teman rapat selain orang beriman",
+    "theme_en": "The futility of disbelievers' wealth and spending, and the prohibition of taking non-believers as intimate confidants",
+    "theme_th": "ความไร้ประโยชน์ของทรัพย์สินและการบริจาคของบรรดาผู้ปฏิเสธศรัทธา และการห้ามยึดเอาผู้ที่ไม่ใช่ผู้ศรัทธาเป็นมิตรสนิทที่รู้เห็นกิจการภายใน",
+    "theme_ms": "Perumpamaan harta yang dibelanjakan oleh golongan kafir yang sia-sia serta larangan menjadikan orang-orang selain mukmin sebagai teman rapat"
   },
   {
     "surah": 3,
@@ -2625,7 +2625,7 @@
     "title_ms": "Wanita yang haram dinikahi kecuali yang dibenarkan",
     "theme_en": "Prohibited and permitted marriages continued",
     "theme_th": "รายละเอียดเพิ่มเติมเกี่ยวกับสตรีที่ต้องห้ามและที่ได้รับอนุมัติให้สมรส",
-    "theme_ms": "Haram menikahi wanita bersuami kecuali hamba sahaya serta hukum perkahwinan mut'ah"
+    "theme_ms": "Haram menikahi wanita bersuami kecuali hamba sahaya serta kewajipan memberikan mahar dalam perkahwinan yang sah"
   },
   {
     "surah": 4,
@@ -2684,7 +2684,7 @@
     "title_th": "สิทธิและข้อกำหนดแห่งกองมรดก",
     "title_ms": "Hak waris bagi setiap kerabat",
     "theme_en": "Laws of inheritance are fixed",
-    "theme_th": "การกำหนดผู้มีสิทธิรับมรดกและพินัยกรรมอย่างชัดเจน",
+    "theme_th": "การกำหนดผู้มีสิทธิรับมรดกและผู้ที่มีพันธสัญญาต่อกัน",
     "theme_ms": "Penetapan bahagian pusaka bagi waris terdekat dan perjanjian sumpah setia"
   },
   {
@@ -2704,12 +2704,12 @@
     "ayah_from": 36,
     "ayah_to": 38,
     "total_ayahs": 3,
-    "title_en": "Huquq-al-Ibad (rights of other human beings)",
-    "title_th": "ฮุกูกุลอิบาด (สิทธิของเพื่อนมนุษย์)",
-    "title_ms": "Huquq al-Ibad (Hak-hak sesama manusia)",
-    "theme_en": "Huquq-al-Ibad (rights of other human beings)",
-    "theme_th": "ฮุกูกุลอิบาด (สิทธิและหน้าที่ต่อเพื่อนมนุษย์)",
-    "theme_ms": "Penjelasan mengenai Huquq al-Ibad (hak-hak dan kewajipan terhadap sesama manusia)"
+    "title_en": "Worshipping Allah Alone and Rights of Fellow Human Beings",
+    "title_th": "การเคารพสักการะอัลลอฮฺเพียงพระองค์เดียว และการทำดีต่อเพื่อนมนุษย์",
+    "title_ms": "Penyembahan Allah Yang Esa dan Berbuat Baik Sesama Manusia",
+    "theme_en": "Worshipping Allah without associating partners with Him, and fulfilling duties toward parents and fellow human beings (Huquq al-Ibad)",
+    "theme_th": "การเคารพสักการะอัลลอฮฺเพียงพระองค์เดียว และการทำดีต่อบิดามารดาและเพื่อนมนุษย์ (ฮุกูกุลอิบาด)",
+    "theme_ms": "Kewajipan menyembah Allah tanpa syirik serta berbuat baik kepada ibu bapa dan sesama manusia (Huquq al-Ibad)"
   },
   {
     "surah": 4,
@@ -3236,7 +3236,7 @@
     "title_th": "การยืนหยัดเป็นพยานด้วยความยุติธรรมและความเมตตาของอัลลอฮฺ",
     "title_ms": "Menegakkan Keadilan dan Kesaksian Benar",
     "theme_en": "Stand for true witness and establish justice and Plot of Jews to kill the Prophet and his eminent companions",
-    "theme_th": "คำสั่งให้ยืนหยัดเป็นพยานด้วยความเที่ยงธรรม รำลึกถึงความเมตตาของอัลลอฮฺ และบทเรียนจากชนรุ่นก่อน",
+    "theme_th": "คำสั่งให้ยืนหยัดเป็นพยานด้วยความเที่ยงธรรมและรำลึกถึงความเมตตาของอัลลอฮฺที่ทรงยับยั้งแผนร้ายของศัตรู",
     "theme_ms": "Seruan menegakkan keadilan dan kesaksian yang benar kerana Allah, serta nikmat keamanan dan keselamatan daripada perancangan musuh"
   },
   {
@@ -3272,7 +3272,7 @@
     "title_th": "ความเท็จของผู้ที่อ้างว่านบีอีซาคือพระเจ้า",
     "title_ms": "Kekufuran Dakwaan terhadap Nabi Isa a.s.",
     "theme_en": "Jesus son of Mary is not God or son of God",
-    "theme_th": "ความปฏิเสธต่อผู้ที่กล่าวอ้างว่านบีอีซาบุตรของมัรยัมคือพระเจ้าหรือบุตรของพระเจ้า",
+    "theme_th": "การปฏิเสธคำกล่าวอ้างของผู้ที่ถือว่าอัลมะซีหฺบุตรของมัรยัมคืออัลลอฮฺ และการยืนยันอำนาจเด็ดขาดของพระองค์",
     "theme_ms": "Penolakan tegas terhadap mereka yang mendakwa Nabi Isa a.s. anak Maryam sebagai Tuhan atau anak Tuhan"
   },
   {
@@ -3389,10 +3389,10 @@
     "ayah_to": 47,
     "total_ayahs": 2,
     "title_en": "Laws of Injeel (Gospel): Those who do not judge by the laws of Allah are transgressors",
-    "title_th": "พวกเขาคือบรรดาผู้ฝ่าฝืน",
+    "title_th": "คัมภีร์อินญีลและบรรดาผู้ฝ่าฝืนที่ไม่ตัดสินตามบทบัญญัติของอัลลอฮฺ",
     "title_ms": "Kitab Injil dan Golongan yang Derhaka",
     "theme_en": "Revelation of the Injeel (Gospel) to Jesus and those who do not judge by what Allah has revealed are transgressors",
-    "theme_th": "พวกเขาคือบรรดาผู้ฝ่าฝืนบทบัญญัติของอัลลอฮฺ",
+    "theme_th": "การประทานคัมภีร์อินญีลแก่นบีอีซา และผู้ที่ไม่ตัดสินตามสิ่งที่อัลลอฮฺทรงประทานลงมาคือบรรดาผู้ฝ่าฝืน",
     "theme_ms": "Pengutusan Kitab Injil sebagai petunjuk serta kewajipan pengikutnya berhukum dengan ajaran Allah"
   },
   {
@@ -3584,7 +3584,7 @@
     "title_th": "อย่าถามคำถามที่อาจนำความยากลำบากมาสู่ตน",
     "title_ms": "Larangan Bertanya Soalan yang Membebankan Serta Adab Menolak Amalan Jahiliah",
     "theme_en": "Do not ask questions like the nation of Musa (Moses) and Superstitions are prohibited in Islam",
-    "theme_th": "อย่าถามคำถามที่มากเกินไปเช่นประชาชาติของนบีมูซา และความงมงายถูกห้ามในอิสลาม",
+    "theme_th": "ข้อห้ามในการถามคำถามที่สร้างความลำบากดังเช่นกลุ่มชนก่อนหน้า และการปฏิเสธธรรมเนียมความเชื่องมงายของยุคญาฮิลียะฮฺ",
     "theme_ms": "Amaran agar tidak terlalu kerap bertanya perkara remeh yang menyusahkan serta penolakan terhadap adat kepercayaan karut"
   },
   {
@@ -3655,9 +3655,9 @@
     "title_en": "Allah has decreed mercy for Himself",
     "title_th": "อัลลอฮฺทรงกำหนดความเมตตาไว้แก่พระองค์เอง",
     "title_ms": "Allah Menetapkan Rahmat atas Diri-Nya",
-    "theme_en": "Allah has decreed mercy for Himself that is why He does not punish any one in this world and Punishment will be on the Day of Judgement",
-    "theme_th": "อัลลอฮฺทรงกำหนดความเมตตาไว้แก่พระองค์เอง ด้วยเหตุนี้พระองค์จึงไม่ทรงลงโทษผู้ใดในโลกนี้ทันที และการลงโทษที่แท้จริงจะมีขึ้นในวันกิยามะฮฺ",
-    "theme_ms": "Allah telah menetapkan sifat rahmat ke atas diri-Nya, justeru Dia tidak menyegerakan balasan azab di dunia, dan azab yang sebenar adalah pada Hari Kiamat."
+    "theme_en": "Allah has decreed mercy upon Himself, and He will surely gather mankind for the Day of Resurrection",
+    "theme_th": "อัลลอฮฺทรงกำหนดความเมตตาไว้แก่พระองค์เอง และพระองค์จะทรงรวบรวมมนุษยชาติไปสู่วันกิยามะฮฺอย่างแน่นอน",
+    "theme_ms": "Allah telah menetapkan sifat rahmat ke atas diri-Nya, dan Dia pasti akan menghimpunkan manusia pada Hari Kiamat serta hanya Dia yang berkuasa memberi manfaat dan mudarat."
   },
   {
     "surah": 6,
@@ -3860,7 +3860,7 @@
     "title_th": "บรรดาลูกหลานและวงศ์วานของนบีอิบรอฮีม",
     "title_ms": "Keturunan Nabi Ibrahim a.s. yang Terpilih",
     "theme_en": "Descendants of Prophet Ibrahim including Musa, Isa and Muhammad, none of them were Mushrikin",
-    "theme_th": "บรรดาลูกหลานของนบีอิบรอฮีม ซึ่งรวมถึงนบีมูซา นบีอีซา และนบีมุฮัมมัด (ซ.ล.) ไม่มีผู้ใดในพวกเขาที่เป็นมุชริก",
+    "theme_th": "บรรดาลูกหลานของนบีอิบรอฮีม ซึ่งรวมถึงนบีมูซาและนบีอีซา ล้วนได้รับทางนำและไม่มีผู้ใดในพวกเขาที่เป็นมุชริก",
     "theme_ms": "Keturunan Nabi Ibrahim a.s. termasuk para nabi terdahulu yang bebas daripada sebarang unsur syirik."
   },
   {
@@ -3871,9 +3871,9 @@
     "title_en": "Revealed the Taurat",
     "title_th": "การประทานคัมภีร์เตารอต",
     "title_ms": "Penurunan Kitab Taurat",
-    "theme_en": "Allah is the One Who revealed the Taurat and Al-Quran",
-    "theme_th": "อัลลอฮฺทรงเป็นผู้ประทานคัมภีร์เตารอตและอัลกุรอานลงมา",
-    "theme_ms": "Allah SWT ialah Zat yang menurunkan Kitab Taurat dan Al-Quran sebagai panduan."
+    "theme_en": "Allah is the One Who revealed the Scripture brought by Musa as light and guidance for mankind",
+    "theme_th": "อัลลอฮฺทรงเป็นผู้ประทานคัมภีร์แก่ท่านนบีมูซาเพื่อเป็นแสงสว่างและทางนำแก่มนุษย์",
+    "theme_ms": "Allah SWT ialah Zat yang menurunkan Kitab yang dibawa oleh Nabi Musa a.s. sebagai cahaya dan petunjuk bagi manusia."
   },
   {
     "surah": 6,
@@ -3956,8 +3956,8 @@
     "title_th": "เมื่อความดีและความชั่วไม่เท่ากัน",
     "title_ms": "Perbezaan antara orang yang beriman dan fasik",
     "theme_en": "When good and bad are treated alike, criminals are appointed as their ringleaders",
-    "theme_th": "เมื่อความดีและความชั่วถูกปฏิบัติเสมือนว่าเท่าเทียมกัน เหล่าอาชญากรผู้ก่อความผิดจะถูกแต่งตั้งให้เป็นหัวโจกในเมืองนั้น",
-    "theme_ms": "Apabila orang yang beriman dan mati jiwanya disamakan, orang-orang zalim sering dilantik menjadi pemimpin dan ketua."
+    "theme_th": "ผู้ที่ได้รับทางนำและแสงสว่างย่อมไม่เหมือนกับผู้ที่อยู่ในความมืดมิด และในแต่ละเมืองจะมีแกนนำผู้กระทำความผิดที่คอยวางอุบายหลอกลวง",
+    "theme_ms": "Orang yang diberi petunjuk dan cahaya tidak sama dengan orang yang berada dalam kegelapan, dan di setiap negeri dijadikan pembesar-pembesar yang jahat melakukan tipu daya."
   },
   {
     "surah": 6,
@@ -4388,8 +4388,8 @@
     "title_th": "อัลลอฮฺทรงช่วยเหลือวงศ์วานอิสรออีล",
     "title_ms": "Penyelamatan Bani Israil oleh Allah",
     "theme_en": "Allah rescued the Children of Israel but they still disbelieved in One God",
-    "theme_th": "อัลลอฮฺทรงช่วยเหลือวงศ์วานอิสรออีล แต่พวกเขาก็ยังคงปฏิเสธศรัทธาต่อพระเจ้าองค์เดียว",
-    "theme_ms": "Allah menyelamatkan Bani Israil tetapi mereka tetap kufur kepada Tuhan Yang Maha Esa"
+    "theme_th": "อัลลอฮฺทรงช่วยเหลือวงศ์วานอิสรออีล แต่พวกเขากลับร้องขอเจว็ดเพื่อเคารพสักการะ",
+    "theme_ms": "Allah menyelamatkan Bani Israil tetapi mereka meminta diadakan berhala untuk disembah"
   },
   {
     "surah": 7,
@@ -4603,9 +4603,9 @@
     "title_en": "Worst people in the sight of Allah",
     "title_th": "กลุ่มชนที่เลวร้ายที่สุด ณ ที่อัลลอฮฺ",
     "title_ms": "Golongan yang Paling Buruk di Sisi Allah",
-    "theme_en": "Worst people in the sight of Allah are those who do not use their common sense and Guard yourselves against temptations of Shaitan",
-    "theme_th": "บรรดาผู้ที่เลวร้ายที่สุด ณ ที่อัลลอฮฺคือผู้ที่ไม่ใช้ปัญญาไตร่ตรอง และคำเตือนให้ระวังการล่อลวงของชัยฏอน",
-    "theme_ms": "Golongan yang paling buruk di sisi Allah ialah mereka yang tidak menggunakan akal fikiran serta peringatan supaya menjaga diri daripada godaan Syaitan"
+    "theme_en": "Worst creatures in the sight of Allah are those who do not use reason, and warning against fitnah (trials and punishment) and betrayal of trusts",
+    "theme_th": "บรรดาผู้ที่เลวร้ายที่สุด ณ ที่อัลลอฮฺคือผู้ที่ไม่ใช้ปัญญาไตร่ตรอง และคำเตือนให้ระวังฟิตนะฮฺ (บททดสอบและการลงโทษ) ตลอดจนการทุจริตต่อหน้าที่",
+    "theme_ms": "Golongan yang paling buruk di sisi Allah ialah mereka yang tidak menggunakan akal fikiran serta peringatan supaya berwaspada terhadap fitnah (ujian dan azab) dan pengkhianatan amanah"
   },
   {
     "surah": 8,
@@ -4805,8 +4805,8 @@
     "ayah_to": 24,
     "total_ayahs": 2,
     "title_en": "Do not take your disbelieving fathers and brothers as allies",
-    "title_th": "อย่าถือเอาบิดาและพี่น้องเป็นมิตร",
-    "title_ms": "Jangan Jadikan Bapa dan Saudara Kamu sebagai Kawan",
+    "title_th": "ห้ามถือเอาบิดาและพี่น้องผู้เลือกการปฏิเสธศรัทธาเป็นมิตร",
+    "title_ms": "Larangan Menjadikan Bapa dan Saudara yang Mengutamakan Kekufuran sebagai Wali",
     "theme_en": "Do not take your fathers and brothers as your friends if they prefer Kufr (unbelief) over Iman (belief)",
     "theme_th": "อย่าถือเอาบิดาและพี่น้องของเจ้าเป็นมิตร หากพวกเขาพอใจการปฏิเสธศรัทธา (กุฟรฺ) มากกว่าการศรัทธา (อีมาน)",
     "theme_ms": "Janganlah kamu jadikan bapa-bapa dan saudara-saudara kamu sebagai kawan rapat jika mereka lebih mengutamakan kekufuran daripada keimanan."
@@ -4828,12 +4828,12 @@
     "ayah_from": 28,
     "ayah_to": 29,
     "total_ayahs": 2,
-    "title_en": "Prohibition of Mushrikin from entering Masjid-al-Haram",
-    "title_th": "ข้อห้ามมิให้บรรดาผู้ตั้งภาคีเข้ามัสยิดอัลฮะรอม",
-    "title_ms": "Larangan Orang Musyrik Memasuki Masjidil Haram",
-    "theme_en": "Prohibition of Mushrikin from entering Masjid-al-Haram",
-    "theme_th": "ข้อห้ามมิให้บรรดาผู้ตั้งภาคี (มุชริกีน) เข้าใกล้มัสยิดอัลฮะรอม",
-    "theme_ms": "Larangan tegas terhadap orang-orang musyrik daripada memasuki kawasan Masjidil Haram."
+    "title_en": "Prohibition of Mushrikin from Masjid al-Haram and Command Regarding Disbelieving People of the Book",
+    "title_th": "ข้อห้ามมิให้บรรดาผู้ตั้งภาคีเข้ามัสยิดอัลฮะรอม และบัญชาให้ต่อสู้ผู้ปฏิเสธสัจธรรมจากอะฮฺลุลกิตาบจนกว่าจะจ่ายญิซยะฮฺ",
+    "title_ms": "Larangan Orang Musyrik Mendekati Masjidil Haram dan Perintah Memerangi Ahli Kitab yang Kufur",
+    "theme_en": "Prohibition of Mushrikin from approaching Masjid al-Haram and the command to fight disbelievers among the People of the Book until they pay the Jizyah",
+    "theme_th": "ข้อห้ามมิให้บรรดาผู้ตั้งภาคี (มุชริกีน) เข้าใกล้มัสยิดอัลฮะรอม และบัญชาให้ต่อสู้ผู้ปฏิเสธสัจธรรมจากอะฮฺลุลกิตาบจนกว่าจะจ่ายญิซยะฮฺ",
+    "theme_ms": "Larangan terhadap orang-orang musyrik daripada mendekati Masjidil Haram dan perintah memerangi golongan Ahli Kitab yang ingkar sehingga mereka membayar jizyah."
   },
   {
     "surah": 9,
@@ -4853,7 +4853,7 @@
     "ayah_to": 35,
     "total_ayahs": 2,
     "title_en": "Warning against devouring people's wealth unjustly and hoarding gold and silver",
-    "title_th": "เตือนสติเรื่องการกักตุนทรัพย์สินของนักบวช",
+    "title_th": "การประณามนักปราชญ์และบาทหลวงที่กินทรัพย์สินผู้คนโดยมิชอบ และโทษของผู้สะสมทองและเงินโดยไม่จ่ายในหนทางของอัลลอฮฺ",
     "title_ms": "Larangan Menyelewengkan Harta Seperti Rabbi dan Paderi",
     "theme_en": "Do not be like Rabbis and Priests who misappropriate the wealth of people",
     "theme_th": "อย่าประพฤติตนเช่นบรรดาแรบไบและนักบวชผู้กินทรัพย์สินของผู้คนโดยมิชอบ",
@@ -5441,11 +5441,11 @@
     "ayah_to": 24,
     "total_ayahs": 10,
     "title_en": "Two parties regarding the Truth: believers and disbelievers",
-    "title_th": "ท่าทีของชาวคัมภีร์ต่อสัจธรรม",
-    "title_ms": "Golongan Ahli Kitab",
-    "theme_en": "People of the Book (Jews and Christians) are of two kinds, those who can see the Truth, and those who choose not to",
-    "theme_th": "บรรดาผู้ได้รับคัมภีร์ (ชาวยิวและคริสเตียน) แบ่งออกเป็นสองจำพวก คือผู้ที่ประจักษ์ในความจริงและผู้ที่ปฏิเสธมัน",
-    "theme_ms": "Ahli Kitab terbahagi kepada dua golongan: mereka yang menerima kebenaran dan mereka yang menentangnya."
+    "title_th": "การเปรียบเทียบระหว่างผู้ปฏิเสธศรัทธากับผู้ศรัทธาต่อสัจธรรม",
+    "title_ms": "Perbandingan antara golongan yang menolak dan menerima kebenaran",
+    "theme_en": "Comparison between the two parties: those who desire only this world and reject the Truth, and the believers who stand upon clear evidence",
+    "theme_th": "การเปรียบเทียบระหว่างสองจำพวก คือผู้ที่ปฏิเสธสัจธรรมและมุ่งหวังแต่โลกดุนยา กับผู้ที่ศรัทธาในสัจธรรมจากพระผู้อภิบาลของพวกเขา",
+    "theme_ms": "Perbandingan antara dua golongan: mereka yang mengutamakan dunia serta mendustakan kebenaran, dan mereka yang beriman serta beramal soleh."
   },
   {
     "surah": 11,
@@ -5647,9 +5647,9 @@
     "title_en": "Brothers of Yusuf plotted against him",
     "title_th": "พี่น้องของนบียูซุฟกับแผนการร้าย",
     "title_ms": "Rancangan jahat saudara-saudara Nabi Yusuf",
-    "theme_en": "Stepbrothers of Yusuf asked their father to send him with them on a hunting trip and threw him in a dark well",
+    "theme_en": "Brothers of Yusuf asked their father to send him with them to play and threw him into the bottom of a well",
     "theme_th": "บรรดาพี่น้องของนบียูซุฟขออนุญาตบิดาพาเขาไปเที่ยว และได้โยนเขาลงในบ่อน้ำอันมืดมิด",
-    "theme_ms": "Saudara-saudara tiri Nabi Yusuf meminta bapa mereka supaya menghantarnya bersama mereka ke tempat berburu lalu mencampaknya ke dalam sebuah telaga yang gelap"
+    "theme_ms": "Saudara-saudara Nabi Yusuf meminta izin bapa mereka untuk membawanya keluar bermain-main lalu mencampaknya ke dalam dasar telaga"
   },
   {
     "surah": 12,
@@ -5840,7 +5840,7 @@
     "title_th": "ครอบครัวของนบียะอฺกูบอพยพมายังอียิปต์",
     "title_ms": "Hijrah keluarga Nabi Ya'qub a.s. ke Mesir",
     "theme_en": "Thus his family relocated from Canaan to Egypt, and Yusuf's prayer to live and die as a Muslim",
-    "theme_th": "ครอบครัวของท่านจึงอพยพจากแผ่นดินคานาอันมายังอียิปต์ พร้อมด้วยดุอาอฺของนบียูซุฟขอให้ทรงให้ท่านมีชีวิตและเสียชีวิตในฐานะมุสลิม",
+    "theme_th": "ครอบครัวของท่านจึงอพยพจากแผ่นดินคานาอันมายังอียิปต์ พร้อมด้วยดุอาอฺของนบียูซุฟขอให้พระองค์ทรงให้ท่านเสียชีวิตในฐานะมุสลิมและรวมอยู่ในหมู่คนดี",
     "theme_ms": "Keluarga Nabi Ya'qub a.s. berpindah dari Kanaan ke Mesir, disertakan doa Nabi Yusuf a.s. agar dimatikan dalam keadaan Islam."
   },
   {
@@ -5924,7 +5924,7 @@
     "title_th": "การรักษาสัญญาที่ให้ไว้ต่ออัลลอฮฺ",
     "title_ms": "Menepati Janji dengan Allah",
     "theme_en": "Those who fulfil their pledge with Allah will have an excellent home in the Hereafter, and those who break their pledge will have the curse and a terrible home",
-    "theme_th": "บรรดาผู้ที่รักษาสัญญาที่ให้ไว้ต่ออัลลอฮฺจะได้รับที่พำนักอันดีงามในปรโลก และผู้ที่ละเมิดสัญญาจะได้รับความกริ้วโกรธและที่พำนักอันชั่วร้าย",
+    "theme_th": "บรรดาผู้ที่รักษาสัญญาที่ให้ไว้ต่ออัลลอฮฺจะได้รับที่พำนักอันดีงามในโลกอาคิเราะฮฺ และผู้ที่ทำลายสัญญาจะได้รับการสาปแช่งและที่พำนักอันชั่วช้า",
     "theme_ms": "Golongan yang menepati janji dengan Allah akan mendapat tempat kediaman yang baik di akhirat, manakala golongan yang melanggar janji tersebut akan mendapat laknat dan tempat kediaman yang buruk."
   },
   {
@@ -6211,7 +6211,7 @@
     "title_en": "Prophet Ibrahim is given the good news of a son",
     "title_th": "ข่าวดีเรื่องบุตรชายแก่นบีอิบรอฮีม",
     "title_ms": "Khabar Gembira Kelahiran Anak bagi Nabi Ibrahim a.s.",
-    "theme_en": "Prophet Ibrahim is given the good news of a son by two angels",
+    "theme_en": "Prophet Ibrahim is given the good news of a son by the angels",
     "theme_th": "นบีอิบรอฮีมได้รับข่าวดีเรื่องการให้กำเนิดบุตรชายผู้มีความรู้จากมลาอิกะฮฺผู้มาเยือน",
     "theme_ms": "Nabi Ibrahim a.s. dikurniakan khabar gembira tentang kelahiran seorang anak lelaki yang alim oleh para malaikat."
   },
@@ -6487,7 +6487,7 @@
     "title_en": "Allah took Muhammad (pbuh) on a night journey",
     "title_th": "อัลลอฮฺทรงให้ท่านนบีมุฮัมมัด (ซ.ล.) เดินทางยามค่ำคืน",
     "title_ms": "Allah memperjalankan Nabi Muhammad s.a.w.",
-    "theme_en": "Allah took Muhammad (pbuh) on a tour of the universe",
+    "theme_en": "Allah took Muhammad (pbuh) on a night journey from al-Masjid al-Haram to al-Masjid al-Aqsa",
     "theme_th": "อัลลอฮฺทรงนำพาท่านนบีมุฮัมมัด (ซ.ล.) เดินทางในยามค่ำคืนจากมัสยิดฮะรอมสู่มัสยิดอักซอ",
     "theme_ms": "Allah memperjalankan Nabi Muhammad s.a.w. pada waktu malam dari Masjid Al-Haram ke Masjid Al-Aqsa"
   },
@@ -6928,12 +6928,12 @@
     "ayah_from": 102,
     "ayah_to": 108,
     "total_ayahs": 7,
-    "title_en": "The Mushrikin",
-    "title_th": "บรรดาผู้ตั้งภาคี (มุชริกีน)",
-    "title_ms": "Golongan Musyrikin",
+    "title_en": "Fate of the Disbelievers and the Believers",
+    "title_th": "ชะตากรรมของบรรดาผู้ปฏิเสธศรัทธาและบรรดาผู้ศรัทธา",
+    "title_ms": "Nasib Golongan Kafir dan Orang-Orang yang Beriman",
     "theme_en": "Fate of the Mushrikin and the Believers on the Day of Judgement",
-    "theme_th": "ชะตากรรมของบรรดาผู้ตั้งภาคี (มุชริกีน) และบรรดาผู้ศรัทธาในวันฟื้นคืนชีพ",
-    "theme_ms": "Nasib golongan musyrik dan orang-orang yang beriman (Mukmin) pada Hari Kiamat"
+    "theme_th": "ชะตากรรมของบรรดาผู้ปฏิเสธศรัทธาและบรรดาผู้ศรัทธาในวันกิยามะฮฺ",
+    "theme_ms": "Nasib golongan kafir dan orang-orang yang beriman pada Hari Kiamat"
   },
   {
     "surah": 18,
@@ -7231,9 +7231,9 @@
     "title_en": "AL-Quran is sent in Arabic",
     "title_th": "อัลกุรอานถูกประทานลงมาเป็นภาษาอาหรับ",
     "title_ms": "Al-Quran Diturunkan dalam Bahasa Arab",
-    "theme_en": "AL-Quran is sent in Arabic to teach and to remind, so read and say, \"O Rabb increase my Knowledge\"",
-    "theme_th": "อัลกุรอานถูกประทานลงมาเป็นภาษาอาหรับเพื่อสั่งสอนและตักเตือน ดังนั้น จงอ่านและกล่าวว่า \"โอ้ พระผู้อภิบาลของฉัน ขอพระองค์ทรงเพิ่มพูนความรู้แก่ฉันด้วยเถิด\"",
-    "theme_ms": "Al-Quran diturunkan dalam bahasa Arab untuk memberikan pengajaran dan peringatan, maka bacalah dan katakanlah, \"Wahai Tuhan Pemeliharaku, tambahkanlah ilmu kepadaku.\""
+    "theme_en": "The Qur'an is revealed in Arabic as a reminder, the command not to hasten recitation before revelation is completed alongside a supplication for knowledge, and Adam's forgotten covenant",
+    "theme_th": "อัลกุรอานถูกประทานลงมาเป็นภาษาอาหรับเพื่อตักเตือน การสั่งไม่ให้รีบเร่งอ่านอัลกุรอานก่อนที่วะฮียฺจะจบลงพร้อมดุอาอฺขอเพิ่มพูนความรู้ และการกล่าวถึงคำมั่นสัญญาของนบีอาดัมที่ลืมเลือน",
+    "theme_ms": "Al-Quran diturunkan dalam bahasa Arab sebagai peringatan, larangan tergesa-gesa membacanya sebelum wahyu selesai disertai doa menambah ilmu, serta kisah perjanjian Nabi Adam a.s. yang dilupakan."
   },
   {
     "surah": 20,
@@ -7399,9 +7399,9 @@
     "title_en": "Allah blessed Ibrahim with son (Ishaq)",
     "title_th": "ความเมตตาที่อัลลอฮฺทรงประทานแก่นบีอิบรอฮีมและวงศ์วาน",
     "title_ms": "Anugerah Keturunan Nabi yang Soleh kepada Nabi Ibrahim a.s.",
-    "theme_en": "Allah blessed Ibrahim with son (Ishaq) and then a grandson (Ya'qoob) and made each of them Prophets",
-    "theme_th": "อัลลอฮฺทรงประทานความเมตตาแก่นบีอิบรอฮีมด้วยการประทานอิสฮากเป็นบุตร และยะอฺกูบเป็นหลาน พร้อมทั้งทรงแต่งตั้งให้ทุกคนเป็นนบี",
-    "theme_ms": "Allah mengurniakan kepada Nabi Ibrahim a.s. anak iaitu Ishak dan cucu iaitu Yaakub, serta menjadikan masing-masing daripada mereka sebagai nabi yang soleh."
+    "theme_en": "Allah blessed Ibrahim with Ishaq and Ya'qoob, made them leaders guiding by His command, and rescued Prophet Lut from the wicked town",
+    "theme_th": "อัลลอฮฺทรงประทานอิสฮากเป็นบุตรและยะอฺกูบเป็นหลานแก่นบีอิบรอฮีม ทรงแต่งตั้งพวกเขาให้เป็นผู้นำที่ชี้แนะแนวทาง และทรงช่วยนบีลูฏให้รอดพ้นจากหมู่ชนที่ชั่วช้า",
+    "theme_ms": "Allah mengurniakan Ishak dan Yaakub kepada Nabi Ibrahim a.s., menjadikan mereka pemimpin yang memberi petunjuk dengan perintah-Nya, serta menyelamatkan Nabi Lut a.s. daripada kaum yang berbuat kejahatan."
   },
   {
     "surah": 21,
@@ -7472,7 +7472,7 @@
     "title_th": "การตอบแทนสำหรับผู้ประกอบคุณความดี",
     "title_ms": "Balasan bagi Amal Salih",
     "theme_en": "Whoever does good deeds, provided he is a believer, his endeavor will not be rejected",
-    "theme_th": "ผู้ใดที่ประกอบคุณความดีในขณะที่เขาเป็นผู้ศรัทธา ความเพียรพยายามของเขาจะไม่ถูกปฏิเสธอย่างแน่นอน",
+    "theme_th": "ผู้ใดที่ประกอบคุณความดีในขณะที่เขาเป็นผู้ศรัทธา ความเพียรพยายามของเขาจะไม่ถูกปฏิเสธ และการเตือนถึงสัญญาแห่งความจริงเมื่อยะอฺญูจและมะอฺญูจถูกปล่อยออกมา",
     "theme_ms": "Sesiapa yang mengerjakan amal soleh dalam keadaan beriman, usahanya tidak akan disia-siakan."
   },
   {
@@ -7528,12 +7528,12 @@
     "ayah_from": 8,
     "ayah_to": 10,
     "total_ayahs": 3,
-    "title_en": "People invoke other deities besides Allah",
-    "title_th": "การวิงวอนขอต่อสิ่งอื่นนอกจากอัลลอฮฺ",
-    "title_ms": "Golongan yang Menyembah Selain Allah",
-    "theme_en": "People invoke other deities besides Allah, without knowledge and guidance",
-    "theme_th": "บรรดาผู้คนที่วิงวอนขอต่อพระเจ้าอื่นนอกเหนือจากอัลลอฮฺ โดยปราศจากความรู้และทางนำ",
-    "theme_ms": "Golongan yang menyembah tuhan-tuhan selain Allah tanpa sebarang ilmu dan petunjuk hidayah"
+    "title_en": "Disputing about Allah without knowledge",
+    "title_th": "ผู้โต้เถียงในเรื่องของอัลลอฮฺด้วยความหยิ่งยโสโดยปราศจากความรู้",
+    "title_ms": "Golongan yang Membantah tentang Allah Tanpa Ilmu",
+    "theme_en": "Those who arrogantly dispute about Allah without knowledge or guidance and their punishment",
+    "theme_th": "ผู้ที่โต้เถียงในเรื่องของอัลลอฮฺโดยปราศจากความรู้และทางนำ เพื่อทำให้ผู้คนหลงทาง จะได้รับความอัปยศในโลกนี้และการลงโทษในวันกิยามะฮฺ",
+    "theme_ms": "Golongan yang membantah tentang Allah tanpa ilmu dan petunjuk untuk menyesatkan manusia serta azab yang menanti mereka"
   },
   {
     "surah": 22,
@@ -7579,9 +7579,9 @@
     "title_en": "Equal rights at al-Masjid al-Haram",
     "title_th": "สิทธิที่เท่าเทียมกัน ณ มัสยิดอัลฮะรอม",
     "title_ms": "Hak Kesamarataan di Masjidil Haram",
-    "theme_en": "Allah has given equal rights to all believers for Masjid-al-Haram whether they are natives or foreigners",
-    "theme_th": "อัลลอฮฺทรงให้สิทธิที่เท่าเทียมกันแก่บรรดาผู้ศรัทธาทุกคน ณ มัสยิดอัลฮะรอม ไม่ว่าจะเป็นชาวพื้นเมืองหรือผู้มาเยือน",
-    "theme_ms": "Allah menetapkan hak yang sama bagi sekalian orang beriman di Masjidil Haram, sama ada penduduk tempatan mahupun pendatang"
+    "theme_en": "The reward of Paradise for believers, and Allah making Al-Masjid Al-Haram equal for all people whether residents or visitors",
+    "theme_th": "รางวัลสวนสวรรค์สำหรับผู้ศรัทธา และการที่อัลลอฮฺทรงให้มัสยิดอัลฮะรอมเป็นสถานที่ซึ่งมนุษย์มีสิทธิเท่าเทียมกันทั้งผู้พำนักอยู่ประจำและผู้มาจากภายนอก",
+    "theme_ms": "Ganjaran Syurga bagi orang beriman, serta Allah menjadikan Masjidil Haram mempunyai hak yang sama bagi seluruh manusia sama ada penduduk tetap mahupun pendatang"
   },
   {
     "surah": 22,
@@ -7699,8 +7699,8 @@
     "title_en": "Allah has given you life and appointed rites for every community",
     "title_th": "อำนาจอันยิ่งใหญ่และการกำหนดบทบัญญัติของอัลลอฮฺ",
     "title_ms": "Kekuasaan Mutlak Allah dan Syariat-Nya",
-    "theme_en": "Allah is the One Who has given you life, cause you to die and will bring you back to life for passing on His Judgement",
-    "theme_th": "อัลลอฮฺคือผู้ทรงประทานชีวิต ทรงให้ตาย และทรงให้ฟื้นคืนชีพ เพื่อทรงตัดสินระหว่างมนุษย์",
+    "theme_en": "Allah has subjected what is on earth and ships at sea for mankind, gives life, causes death, will resurrect them, and appointed rites for every community",
+    "theme_th": "อัลลอฮฺทรงอำนวยความสะดวกในสรรพสิ่งแก่ปวงมนุษย์ ทรงให้มีชีวิต ทรงให้ตาย และทรงให้ฟื้นคืนชีพ ตลอดจนทรงกำหนดบทบัญญัติแก่ทุกประชาชาติ",
     "theme_ms": "Allah Yang Maha Esa menguasai alam, menghidupkan dan mematikan manusia, serta menetapkan syariat bagi setiap umat"
   },
   {
@@ -7816,12 +7816,12 @@
     "ayah_from": 45,
     "ayah_to": 50,
     "total_ayahs": 6,
-    "title_en": "Musa was sent to Fir'on",
-    "title_th": "นบีมูซาถูกส่งไปยังฟิรเอานฺ",
-    "title_ms": "Utusan Nabi Musa a.s. kepada Firaun",
-    "theme_en": "Musa was sent to Fir'on and his chiefs; they also disbelieved and faced destruction",
-    "theme_th": "นบีมูซาถูกส่งไปพร้อมกับโองการทั้งหลายไปยังฟิรเอานฺและบรรดาหัวหน้าของเขา แต่พวกเขาปฏิเสธศรัทธาและต้องประสบกับความพินาศ",
-    "theme_ms": "Nabi Musa a.s. dan saudaranya Harun diutus kepada Firaun dan pembesar-pembesarnya; namun mereka angkuh dan mendustakan kebenaran lalu dibinasakan."
+    "title_en": "Sending Musa and Harun to Fir'on and the Sign of Isa and Maryam",
+    "title_th": "การส่งนบีมูซาและนบีฮารูนไปยังฟิรเอานฺ และสัญญาณในเรื่องของนบีอีซาและมัรยัม",
+    "title_ms": "Pengutusan Nabi Musa dan Harun kepada Firaun serta Tanda pada Nabi Isa dan Maryam",
+    "theme_en": "Musa and Harun were sent with signs to Fir'on and his chiefs who disbelieved and were destroyed, and Isa son of Maryam and his mother were made a sign",
+    "theme_th": "นบีมูซาและนบีฮารูนถูกส่งไปพร้อมด้วยสัญญาณทั้งหลายไปยังฟิรเอานฺและบรรดาหัวหน้าของเขา แต่พวกเขาปฏิเสธศรัทธาจึงถูกทำลาย และการตั้งให้นบีอีซาบุตรของมัรยัมและมารดาของท่านเป็นสัญญาณหนึ่ง",
+    "theme_ms": "Nabi Musa a.s. dan saudaranya Harun a.s. diutus kepada Firaun dan pembesar-pembesarnya namun didustakan lalu dibinasakan, serta kisah Nabi Isa a.s. dan ibunya Maryam sebagai tanda kekuasaan Allah."
   },
   {
     "surah": 23,
@@ -7936,10 +7936,10 @@
     "ayah_from": 1,
     "ayah_to": 2,
     "total_ayahs": 2,
-    "title_en": "Punishment for rape or fornication",
+    "title_en": "Punishment for fornication (Zina)",
     "title_th": "บทบัญญัติการลงโทษผู้ผิดประเวณี",
     "title_ms": "Hukuman Sebat bagi Kes Zina",
-    "theme_en": "Punishment for rape or fornication",
+    "theme_en": "Ordaining the punishment of a hundred lashes for the female and male guilty of fornication (Zina)",
     "theme_th": "บทบัญญัติการเฆี่ยนคนผิดประเวณีทั้งชายและหญิงคนละหนึ่งร้อยครั้งตามกฎหมายอิสลาม",
     "theme_ms": "Ketentuan hukum sebat sebanyak seratus kali bagi penzina lelaki dan perempuan demi menegakkan keadilan syariat."
   },
@@ -8119,9 +8119,9 @@
     "title_en": "Etiquettes of eating at houses",
     "title_th": "มารยาทในการรับประทานอาหารตามเคหสถาน",
     "title_ms": "Adab makan di rumah-rumah",
-    "theme_en": "Etiquettes of eating at houses other than your own",
-    "theme_th": "มารยาทในการรับประทานอาหาร ณ เคหสถานอื่นที่ไม่ใช่บ้านของตนเอง",
-    "theme_ms": "Adab makan di rumah selain rumah sendiri"
+    "theme_en": "Dress concession for elderly women, and etiquettes of eating and greeting when entering houses",
+    "theme_th": "ข้อผ่อนผันเรื่องการแต่งกายของสตรีสูงวัย และมารยาทในการรับประทานอาหารและการเข้าเคหสถาน",
+    "theme_ms": "Kelonggaran berpakaian bagi wanita tua serta adab makan dan memberi salam ketika memasuki rumah"
   },
   {
     "surah": 24,
@@ -8179,9 +8179,9 @@
     "title_en": "Unbelievers",
     "title_th": "บรรดาผู้ปฏิเสธศรัทธา",
     "title_ms": "Golongan Kafir",
-    "theme_en": "Unbelievers who ask for angels today will ask for a stone barrier between them and the angels of punishment",
-    "theme_th": "บรรดาผู้ปฏิเสธศรัทธาที่เรียกร้องหาเหล่ามลาอิกะฮฺในวันนี้ จะร้องขอกำแพงหินกั้นระหว่างพวกเขากับมลาอิกะฮฺแห่งการลงโทษ",
-    "theme_ms": "Orang-orang kafir yang meminta para malaikat pada hari ini akan meminta penghalang batu antara mereka dan malaikat azab"
+    "theme_en": "Disbelievers who demand to see angels will have no good tidings on the Day they see them, and their deeds will be made as dispersed dust",
+    "theme_th": "บรรดาผู้ปฏิเสธศรัทธาที่เรียกร้องขอดูมลาอิกะฮฺหรืออัลลอฮฺ จะไม่มีข่าวดีในวันที่พวกเขาเห็นมลาอิกะฮฺ และการงานของพวกเขาจะกลายเป็นละอองฝุ่นที่ปลิวว่อน",
+    "theme_ms": "Orang-orang kafir yang meminta agar diturunkan malaikat tidak akan mendapat sebarang berita gembira pada hari mereka melihat malaikat, dan segala amalan mereka akan dijadikan debu yang berterbangan"
   },
   {
     "surah": 25,
@@ -8443,9 +8443,9 @@
     "title_en": "Prophet Sulaiman",
     "title_th": "เรื่องราวนบีสุลัยมาน",
     "title_ms": "Kisah Nabi Sulaiman a.s.",
-    "theme_en": "Story of Prophet Sulaiman, to whom Allah gave rule over jinns, men, birds and winds",
-    "theme_th": "เรื่องราวของนบีสุลัยมาน ผู้ซึ่งอัลลอฮฺทรงประทานอำนาจการปกครองเหนือเหล่าญิน มนุษย์ นก และสายลม",
-    "theme_ms": "Kisah Nabi Sulaiman a.s. yang dikurniakan oleh Allah kekuasaan ke atas golongan jin, manusia, burung, dan angin."
+    "theme_en": "Story of Prophet Sulaiman, whom Allah granted knowledge and hosts of jinns, men, and birds, and the incident in the valley of the ants",
+    "theme_th": "เรื่องราวของนบีสุลัยมาน ผู้ซึ่งอัลลอฮฺทรงประทานความรู้และไพร่พลจากเหล่าญิน มนุษย์ และนก ตลอดจนเหตุการณ์ในหุบเขามด",
+    "theme_ms": "Kisah Nabi Sulaiman a.s. yang dikurniakan ilmu serta bala tentera daripada golongan jin, manusia, dan burung, dan peristiwa di lembah semut."
   },
   {
     "surah": 27,
@@ -8516,8 +8516,8 @@
     "title_th": "การสรรเสริญแด่อัลลอฮฺ",
     "title_ms": "Segala Pujian bagi Allah",
     "theme_en": "Praise to Allah and peace be on His Rasools",
-    "theme_th": "การสรรเสริญเป็นสิทธิ์ของอัลลอฮฺ และความสันติสุขจงมีแด่บรรดารอซูลของพระองค์",
-    "theme_ms": "Segala puji bagi Allah serta kesejahteraan ke atas para rasul-Nya."
+    "theme_th": "การสรรเสริญเป็นสิทธิ์ของอัลลอฮฺ และความสันติสุขจงมีแด่ปวงบ่าวของพระองค์ผู้ซึ่งพระองค์ทรงคัดเลือก",
+    "theme_ms": "Segala puji bagi Allah serta kesejahteraan ke atas hamba-hamba-Nya yang telah dipilih-Nya."
   },
   {
     "surah": 27,
@@ -8635,9 +8635,9 @@
     "title_en": "Fir'on and his chiefs disbelieved",
     "title_th": "ฟิรเอานฺและบริวารปฏิเสธศรัทธา",
     "title_ms": "Keingkaran Firaun dan Pembesarnya",
-    "theme_en": "Fir'on and his chiefs disbelieved; as result Allah destroyed them but saved the Children of Israel",
-    "theme_th": "ฟิรเอานฺและเหล่าบริวารปฏิเสธศรัทธา ส่งผลให้อัลลอฮฺทรงทำลายล้างพวกเขาแต่ทรงช่วยวงศ์วานอิสรออีลให้รอดพ้น",
-    "theme_ms": "Firaun dan pembesar-pembesarnya bersikap kufur, lalu Allah membinasakan mereka dan menyelamatkan Bani Israil."
+    "theme_en": "Fir'on and his chiefs disbelieved and were arrogant; as a result, Allah destroyed them in the sea and cursed them",
+    "theme_th": "ฟิรเอานฺและเหล่าบริวารปฏิเสธศรัทธาและหยิ่งผยอง ส่งผลให้อัลลอฮฺทรงทำลายล้างพวกเขาในทะเลและทรงให้การสาปแช่งตามติดพวกเขา",
+    "theme_ms": "Firaun dan pembesar-pembesarnya bersikap kufur dan sombong, lalu Allah membinasakan mereka di dalam laut serta menimpakan laknat ke atas mereka."
   },
   {
     "surah": 28,
@@ -8647,9 +8647,9 @@
     "title_en": "Information about the destruction of prior generations",
     "title_th": "ข่าวคราวเกี่ยวกับการทำลายล้างประชาชาติในอดีต",
     "title_ms": "Pengajaran daripada Kebinasaan Umat-umat Terdahulu",
-    "theme_en": "Information about the destruction of prior generations is given to teach a lesson",
-    "theme_th": "การบอกเล่าเรื่องราวความพินาศของประชาชาติในยุคก่อนหน้าเพื่อให้เป็นบทเรียนสอนใจ",
-    "theme_ms": "Kisah kemusnahan generasi-generasi masa lalu dipaparkan sebagai iktibar dan pengajaran."
+    "theme_en": "Granting the Scripture to Musa after destroying prior generations, and affirming that revelation to Muhammad is a mercy and proof from Allah",
+    "theme_th": "การประทานคัมภีร์แก่มูซาภายหลังการทำลายประชาชาติในอดีต และการยืนยันว่าการประทานวะฮียฺแก่นบีมุฮัมมัดคือความเมตตาและข้อพิสูจน์จากอัลลอฮฺ",
+    "theme_ms": "Pemberian Kitab kepada Nabi Musa a.s. setelah kebinasaan umat terdahulu, dan penegasan bahawa wahyu kepada Nabi Muhammad s.a.w. adalah rahmat serta bukti kebenaran daripada Allah."
   },
   {
     "surah": 28,
@@ -8731,9 +8731,9 @@
     "title_en": "Allah tests the believers to distinguish the truthful from the liars",
     "title_th": "อัลลอฮฺทรงทดสอบบรรดาผู้ศรัทธา",
     "title_ms": "Ujian bagi Orang-orang yang Beriman",
-    "theme_en": "Allah tests the believers to see who is truthful and who is a liar",
+    "theme_en": "Allah tests the believers to make evident who is truthful and who is a liar",
     "theme_th": "อัลลอฮฺทรงทดสอบบรรดาผู้ศรัทธา เพื่อทรงจำแนกผู้ที่สัตย์จริงและผู้ที่พูดปด",
-    "theme_ms": "Allah menguji orang-orang yang beriman untuk mengetahui siapa yang benar dan siapa yang dusta"
+    "theme_ms": "Allah menguji orang-orang yang beriman untuk menzahirkan siapa yang benar dan siapa yang berdusta"
   },
   {
     "surah": 29,
@@ -9221,11 +9221,11 @@
     "ayah_to": 36,
     "total_ayahs": 2,
     "title_en": "Qualities of the believers and complete submission to Allah and His Messenger",
-    "title_th": "ความเหมาะสมของผู้ศรัทธาต่อคำตัดสินของอัลลอฮฺและรอซูล",
-    "title_ms": "Kepatuhan Mutlak kepada Allah dan Rasul",
-    "theme_en": "It is not fitting for believers to have option in what has been decided by Allah and His Rasool",
-    "theme_th": "ไม่เป็นการสมควรสำหรับผู้ศรัทธาทั้งชายและหญิงที่จะมีทางเลือกอื่นใด เมื่ออัลลอฮฺและรอซูลของพระองค์ได้ทรงตัดสินกิจการใดแล้ว",
-    "theme_ms": "Kewajipan orang beriman agar taat dan tidak mempunyai pilihan sendiri apabila Allah dan Rasul-Nya telah menetapkan sesuatu hukum."
+    "title_th": "คุณลักษณะของผู้ศรัทธาและการน้อมรับคำตัดสินของอัลลอฮฺและรอซูล",
+    "title_ms": "Sifat-sifat Mukmin dan Kepatuhan Mutlak kepada Allah dan Rasul",
+    "theme_en": "Qualities of believing men and women promised forgiveness and great reward, and believers have no choice once Allah and His Messenger have decided a matter",
+    "theme_th": "คุณลักษณะของบรรดาผู้ศรัทธาชายและหญิงที่อัลลอฮฺทรงเตรียมการอภัยโทษและรางวัลอันยิ่งใหญ่ไว้ให้ และไม่บังควรสำหรับผู้ศรัทธาที่จะมีทางเลือกอื่นใดเมื่ออัลลอฮฺและรอซูลของพระองค์ได้ตัดสินกิจการใดแล้ว",
+    "theme_ms": "Sifat-sifat lelaki dan wanita beriman yang dijanjikan keampunan dan ganjaran besar, serta tiada pilihan lain apabila Allah dan Rasul-Nya telah menetapkan sesuatu urusan."
   },
   {
     "surah": 33,
@@ -9561,7 +9561,7 @@
     "title_ms": "Al-Quran diturunkan oleh Tuhan Yang Maha Mengasihani",
     "theme_en": "AL-Quran is revealed by the Allah to warn people and Prophet is told that he could warn only those people who have the fear of Allah",
     "theme_th": "อัลกุรอานถูกประทานลงมาจากพระผู้ทรงอภิบาลผู้ทรงเมตตาเสมอเพื่อตักเตือนผู้คน และท่านนบีจะตักเตือนได้เฉพาะผู้ที่ยำเกรงต่อพระองค์เท่านั้น",
-    "theme_ms": "Al-Quran diturunkan oleh Allah Yang Maha Bijaksana untuk memberi amaran kepada kaum yang bertaubat dan takut kepada peringatan"
+    "theme_ms": "Al-Quran diturunkan oleh Tuhan Yang Maha Perkasa lagi Maha Mengasihani untuk memberi amaran kepada kaum yang lalai, dan peringatan itu hanya bermanfaat bagi sesiapa yang mengikut peringatan serta takut kepada Tuhan Yang Maha Pemurah secara ghaib"
   },
   {
     "surah": 36,
@@ -9616,12 +9616,12 @@
     "ayah_from": 41,
     "ayah_to": 50,
     "total_ayahs": 10,
-    "title_en": "Disbelievers' attitude towards spending in the way of Allah",
-    "title_th": "ทัศนคติของผู้ปฏิเสธศรัทธาต่อการบริจาคทาน",
-    "title_ms": "Sikap orang-orang kafir terhadap infaq di jalan Allah",
-    "theme_en": "Disbeliever's attitude towards spending in the way of Allah",
-    "theme_th": "ทัศนคติของผู้ปฏิเสธศรัทธาต่อการบริจาคทานในทางของอัลลอฮฺ",
-    "theme_ms": "Sikap orang-orang kafir terhadap perbelanjaan di jalan Allah"
+    "title_en": "Sign of the Laden Ship and Disbelievers' Obstinacy Toward Spending and the Hour",
+    "title_th": "สัญญาณแห่งเรือเดินสมุทร และความดื้อรั้นของผู้ปฏิเสธศรัทธาต่อการบริจาคและสัญญาวันสิ้นโลก",
+    "title_ms": "Tanda Kekuasaan pada Bahtera serta Keingkaran Kafir Terhadap Infaq dan Hari Kiamat",
+    "theme_en": "Signs of Allah's mercy in carrying mankind in ships, and how disbelievers turn away from His signs, mock charity, and challenge the promise of punishment",
+    "theme_th": "สัญญาณความเมตตาของอัลลอฮฺในการเดินทางทางเรือ และการที่ผู้ปฏิเสธศรัทธาผินหลังให้สัญญาณของพระองค์ ปฏิเสธการบริจาคทาน และท้าทายสัญญาแห่งการลงโทษ",
+    "theme_ms": "Tanda rahmat Allah melalui pengangkutan di laut, serta sikap golongan kafir yang berpaling daripada ayat Allah, enggan berinfaq, dan mencabar janji azab."
   },
   {
     "surah": 36,
@@ -9688,12 +9688,12 @@
     "ayah_from": 1,
     "ayah_to": 11,
     "total_ayahs": 11,
-    "title_en": "Allah testifies",
-    "title_th": "อัลลอฮฺทรงเป็นพยาน",
-    "title_ms": "Allah Bersaksi",
-    "theme_en": "Allah testifies that your God is one God and that shaitans do not have any access to the exalted assembly of angels",
-    "theme_th": "อัลลอฮฺทรงเป็นพยานว่าพระเจ้าของพวกท่านคือพระองค์เดียว และบรรดาชัยฏอนไม่สามารถล่วงล้ำเข้าฟังการประชุมอันสูงส่งของเหล่ามลาอิกะฮฺได้",
-    "theme_ms": "Allah bersaksi bahawa Tuhan kamu adalah Tuhan Yang Maha Esa dan syaitan-syaitan tidak dapat menghampiri perhimpunan malaikat yang tertinggi"
+    "title_en": "Allah Swears by the Angels on His Oneness and Guarding the Heavens",
+    "title_th": "การสาบานของอัลลอฮฺถึงความเป็นเอกะของพระองค์ และการพิทักษ์ฟากฟ้า",
+    "title_ms": "Sumpah Allah Demi Para Malaikat tentang Keesaan-Nya dan Pemeliharaan Langit",
+    "theme_en": "Allah swears by the angels arrayed in ranks that your God is One, and devils have no access to the exalted assembly",
+    "theme_th": "อัลลอฮฺทรงสาบานด้วยเหล่ามลาอิกะฮฺว่าพระเจ้าของพวกท่านคือพระองค์เดียว และบรรดาชัยฏอนไม่สามารถล่วงล้ำเข้าฟังการประชุมอันสูงส่งของเหล่ามลาอิกะฮฺได้",
+    "theme_ms": "Allah bersumpah dengan para malaikat yang berbaris bahawa Tuhan kamu ialah Tuhan Yang Maha Esa dan syaitan-syaitan tidak dapat mendengar perhimpunan malaikat yang tertinggi"
   },
   {
     "surah": 37,
@@ -9809,7 +9809,7 @@
     "ayah_to": 138,
     "total_ayahs": 8,
     "title_en": "Lut was also a Rasool",
-    "title_th": "นบีลูฏก็เป็นรอซูลเช่นกัน",
+    "title_th": "การตอบแทนความดีแก่นบีอิลยาส และเรื่องราวของนบีลูฏผู้เป็นรอซูล",
     "title_ms": "Nabi Lut a.s. juga seorang Rasul",
     "theme_en": "Lut was also a Rasool of Allah",
     "theme_th": "นบีลูฏก็เป็นหนึ่งในบรรดารอซูลของอัลลอฮฺเช่นเดียวกัน",
@@ -9908,7 +9908,7 @@
     "title_th": "นบีอัยยูบ (อ.ล.)",
     "title_ms": "Kisah Nabi Ayub a.s.",
     "theme_en": "Story of Ayub (Job), his sickness and relief",
-    "theme_th": "เรื่องราวของนบีอัยยูบ (อ.ล.) ความเจ็บป่วย และการที่พระองค์ทรงบรรเทาทุกข์ให้แก่เขา",
+    "theme_th": "เรื่องราวของนบีอัยยูบ (อ.ล.) ความเจ็บป่วยและการที่อัลลอฮฺทรงบรรเทาทุกข์ให้แก่ท่าน รวมถึงการรำลึกถึงบรรดานบีผู้ประเสริฐท่านอื่น ๆ",
     "theme_ms": "Kisah Nabi Ayub a.s., ujian kesakitan yang menimpanya serta nikmat kesembuhan yang dikurniakan oleh Allah."
   },
   {
@@ -10219,9 +10219,9 @@
     "title_en": "Creation of earth",
     "title_th": "การสร้างแผ่นดิน",
     "title_ms": "Penciptaan bumi",
-    "theme_en": "Story of the creation of earth, mountains, seasons, skies and heavens",
-    "theme_th": "เรื่องราวการกำเนิดแผ่นดิน ภูเขา ฤดูกาล และชั้นฟ้าทั้งหลาย",
-    "theme_ms": "Kisah penciptaan bumi, gunung-ganang, musim, serta lapisan-lapisan langit."
+    "theme_en": "Story of the creation of the earth, mountains, sustenance, and the seven heavens",
+    "theme_th": "เรื่องราวการสร้างแผ่นดิน เทือกเขา ปัจจัยยังชีพ และชั้นฟ้าทั้งหลาย",
+    "theme_ms": "Kisah penciptaan bumi, gunung-ganang, rezeki, serta lapisan-lapisan langit."
   },
   {
     "surah": 41,
@@ -10483,9 +10483,9 @@
     "title_en": "On the Day of Judgement",
     "title_th": "ในวันกิยามะฮฺ",
     "title_ms": "Pada Hari Kiamat",
-    "theme_en": "On the Day of Judgement believers will have no fear or regret, they will be warded paradise and made happy and O Prophet tell the Christians, if Allah had a son, I would have been the first one to worship him",
-    "theme_th": "ในวันกิยามะฮฺ บรรดาผู้ศรัทธาจะไม่มีความหวาดกลัวและไม่เสียใจ พวกเขาจะได้รับสวนสวรรค์และมีความสุขสำราญ และโอ้นบี จงกล่าวแก่ชาวคริสต์ว่า หากอัลลอฮฺทรงมีพระบุตร ฉันก็จะเป็นคนแรกในกลุ่มผู้เคารพสักการะ",
-    "theme_ms": "Pada Hari Kiamat, orang-orang yang beriman tidak akan berasa takut atau berdukacita, mereka akan dimasukkan ke dalam Syurga serta diberikan kegembiraan; dan wahai Nabi Muhammad, katakanlah kepada orang-orang Kristian, sekiranya Allah mempunyai anak, akulah orang yang pertama sekali menyembahnya."
+    "theme_en": "On the Day of Judgement believers will have no fear or grief, they will enter Paradise delighted, and O Prophet, say that if the Most Merciful had a son, I would be the first among worshippers",
+    "theme_th": "ในวันกิยามะฮฺ บรรดาผู้ศรัทธาจะไม่มีความหวาดกลัวและไม่เศร้าสลดใจ พวกเขาจะได้เข้าสวนสวรรค์ด้วยความสุขสำราญ และโอ้นบี จงกล่าวเถิดว่า หากพระผู้ทรงกรุณาปรานีทรงมีพระบุตร ฉันก็จะเป็นคนแรกในหมู่ผู้เคารพภักดี",
+    "theme_ms": "Pada Hari Kiamat, orang-orang yang beriman tidak akan berasa takut atau berdukacita, mereka akan dimasukkan ke dalam Syurga serta diberikan kegembiraan; dan wahai Nabi Muhammad, katakanlah sekiranya Tuhan Yang Maha Pemurah mempunyai anak, akulah orang yang pertama sekali beribadat (kepada-Nya)."
   },
   {
     "surah": 44,
@@ -10519,9 +10519,9 @@
     "title_en": "Allah delivered the Children of Israel",
     "title_th": "อัลลอฮฺทรงช่วยเหลือวงศ์วานอิสรออีล",
     "title_ms": "Allah menyelamatkan Bani Israil",
-    "theme_en": "Allah delivered the Children of Israel and chose them over the nations of the world inspite of their weaknesses and Day of Sorting Out is the time appointed for resurrection",
-    "theme_th": "อัลลอฮฺทรงช่วยเหลือวงศ์วานอิสรออีลและทรงคัดเลือกพวกเขาเหนือประชาชาติต่าง ๆ ในสากลโลกทั้งที่มีความอ่อนแอ และวันแห่งการจำแนกคือเวลาที่ถูกกำหนดไว้สำหรับการฟื้นคืนชีพ",
-    "theme_ms": "Allah telah menyelamatkan Bani Israil dan memilih mereka mengatasi umat-umat lain di dunia meskipun mereka mempunyai pelbagai kelemahan, dan Hari Pemisahan adalah masa yang telah ditetapkan bagi kebangkitan semula."
+    "theme_en": "Allah delivered the Children of Israel and chose them knowingly over the peoples of their time, and the Day of Sorting Out is the appointed time for them all",
+    "theme_th": "อัลลอฮฺทรงช่วยเหลือวงศ์วานอิสรออีลและทรงคัดเลือกพวกเขาเหนือประชาชาติทั้งหลายด้วยความรอบรู้ของพระองค์ และวันแห่งการตัดสินจำแนกคือเวลาที่ถูกกำหนดไว้สำหรับพวกเขาทั้งหมด",
+    "theme_ms": "Allah telah menyelamatkan Bani Israil dan memilih mereka mengatasi umat-umat lain pada zaman itu dengan ilmu pengetahuan-Nya, dan Hari Pemisahan ialah waktu yang telah ditetapkan bagi mereka semua."
   },
   {
     "surah": 44,
@@ -10567,9 +10567,9 @@
     "title_en": "Allah has subjected the seas",
     "title_th": "อัลลอฮฺทรงน้อมนำท้องทะเล",
     "title_ms": "Allah menundukkan lautan",
-    "theme_en": "Allah has subjected the seas and all that is between the heavens and the earth for human beings and  Israelites made sects in their religion after the knowledge has come to them through Torah",
-    "theme_th": "อัลลอฮฺทรงน้อมนำท้องทะเลและทุกสิ่งที่อยู่ระหว่างชั้นฟ้าทั้งหลายและแผ่นดินให้เป็นประโยชน์แก่มนุษย์ และวงศ์วานอิสรออีลได้แตกแยกออกเป็นนิกายต่าง ๆ ในศาสนาของพวกเขาหลังจากที่มีความรู้มาหาพวกเขาแล้วผ่านคัมภีร์เตารอต",
-    "theme_ms": "Allah telah menundukkan lautan serta segala yang ada di antara langit dan bumi untuk kegunaan manusia, manakala kaum Bani Israil pula berpecah kepada pelbagai golongan dalam urusan agama mereka setelah datangnya ilmu pengetahuan kepada mereka melalui Kitab Taurat."
+    "theme_en": "Allah has subjected the sea and whatever is in the heavens and earth for human beings, and the Children of Israel differed in religion only after knowledge had come to them",
+    "theme_th": "อัลลอฮฺทรงทำให้ทะเลและทุกสิ่งที่อยู่ในชั้นฟ้าทั้งหลายและแผ่นดินเป็นประโยชน์แก่มนุษย์ และวงศ์วานอิสรออีลได้ขัดแย้งกันในเรื่องศาสนาหลังจากที่ได้มีความรู้มายังพวกเขาแล้ว",
+    "theme_ms": "Allah telah menundukkan lautan serta segala yang ada di langit dan di bumi untuk kegunaan manusia, dan kaum Bani Israil berselisih dalam urusan agama setelah datangnya ilmu pengetahuan kepada mereka."
   },
   {
     "surah": 45,
@@ -10844,7 +10844,7 @@
     "title_th": "ชาวอาหรับเบดูอิน",
     "title_ms": "Orang Arab Badui",
     "theme_en": "Beduin Arabs who did not go with the Prophet for war between Islam and Kufr are condemned for lagging behind and Only blind, lame and sick are exempt from war",
-    "theme_th": "ชาวอาหรับเบดูอินผู้ไม่ยอมออกเดินทางร่วมกับท่านนบีในสงครามระหว่างอิสลามกับการปฏิเสธศรัทธา ถูกตำหนิที่รั้งรออยู่เบื้องหลัง และมีเพียงคนตาบอด คนง่อย และคนป่วยเท่านั้นที่ได้รับการยกเว้นจากการร่วมรบ",
+    "theme_th": "ชาวอาหรับชนบทผู้ไม่ยอมออกเดินทางร่วมกับท่านนบีถูกตำหนิที่รั้งรออยู่เบื้องหลัง และคนตาบอด คนพิการ และคนป่วยได้รับการยกเว้นจากการร่วมรบ",
     "theme_ms": "Orang-orang Arab Badui yang tidak turut serta bersama Nabi Muhammad dalam peperangan antara Islam dan kekufuran telah dicela kerana ketinggalan di belakang, dan hanya golongan yang buta, tempang, serta sakit sahaja yang diberi kelonggaran daripada kewajipan berperang."
   },
   {
@@ -10904,7 +10904,7 @@
     "title_th": "ความแตกต่างระหว่างผู้ศรัทธาที่แท้จริงกับมุสลิมทั่วไป",
     "title_ms": "Perbezaan Mukmin Sejati dan Muslim",
     "theme_en": "Difference between a real Believer and a Muslim",
-    "theme_th": "ความแตกต่างระหว่างบรรดาผู้ศรัทธาที่แท้จริงกับชาวอาหรับชนบท (อัล-อะอฺรอบ)",
+    "theme_th": "ความแตกต่างระหว่างบรรดาผู้ศรัทธาที่แท้จริงกับผู้ที่เพียงเข้ารับอิสลาม (ดังกรณีชาวอาหรับชนบท)",
     "theme_ms": "Penjelasan mengenai perbezaan antara orang yang beriman secara sejati dengan orang yang baru Islam"
   },
   {
@@ -11044,12 +11044,12 @@
     "ayah_from": 1,
     "ayah_to": 18,
     "total_ayahs": 18,
-    "title_en": "Scene of the 1st Revelation",
-    "title_th": "เหตุการณ์การรับวะฮียฺครั้งแรก",
-    "title_ms": "Peristiwa Turunnya Wahyu Pertama",
-    "theme_en": "Scene of the 1st Revelation, brought by angel Gabriel to Prophet Muhammad and Allah gave him a tour of heavens, paradise and other great signs",
-    "theme_th": "ฉากเหตุการณ์การรับวะฮียฺครั้งแรก ซึ่งนำมาโดยมลาอิกะฮฺญิบรีลถึงนบีมุฮัมมัด และอัลลอฮฺทรงให้ท่านได้ชมสวนสวรรค์และสัญญาณอันยิ่งใหญ่อื่นๆ",
-    "theme_ms": "Peristiwa turunnya wahyu pertama yang dibawa oleh Malaikat Jibril kepada Nabi Muhammad, serta Allah memperlihatkan kepada baginda perjalanan menembusi langit, Syurga, dan tanda-tanda kebesaran yang agung."
+    "title_en": "Affirmation of Revelation and the Prophet's Sighting of Angel Jibril",
+    "title_th": "การประทานวะฮียฺและการที่ท่านนบีได้เห็นมลาอิกะฮฺญิบรีล",
+    "title_ms": "Kebenaran Wahyu dan Penglihatan Nabi terhadap Malaikat Jibril",
+    "theme_en": "Affirmation of the truthfulness of the revelation conveyed by Angel Jibril to Prophet Muhammad, whom he saw near Sidrat al-Muntaha and Paradise alongside great signs of his Lord",
+    "theme_th": "การยืนยันความสัจจริงของวะฮียฺที่มลาอิกะฮฺญิบรีลนำมายังท่านนบีมุฮัมมัด และการที่อัลลอฮฺทรงให้ท่านได้เห็นสวนสวรรค์และสัญญาณอันยิ่งใหญ่ของพระองค์",
+    "theme_ms": "Penegasan kebenaran wahyu yang dibawa oleh Malaikat Jibril kepada Nabi Muhammad, serta Allah memperlihatkan kepada baginda Sidratul Muntaha, Syurga, dan tanda-tanda kebesaran-Nya yang agung."
   },
   {
     "surah": 53,
@@ -11465,11 +11465,11 @@
     "ayah_to": 67,
     "total_ayahs": 1,
     "title_en": "Which of the favors of your Lord would you deny?",
-    "title_th": "สิ่งที่ดีและงดงาม",
-    "title_ms": "Segala Yang Baik Dan Indah",
+    "title_th": "ความโปรดปรานใดเล่าที่พวกเจ้าทั้งสองปฏิเสธ",
+    "title_ms": "Nikmat Tuhan Yang Manakah Yang Kamu Berdua Dustakan?",
     "theme_en": "So which of the favors of your Lord would you both deny?",
-    "theme_th": "ภายในสวนสวรรค์เต็มไปด้วยสิ่งที่ดีงามและโสภา",
-    "theme_ms": "Di dalam taman syurga dipenuhi dengan pelbagai nikmat yang baik serta amat indah mempesonakan."
+    "theme_th": "แล้วความโปรดปรานอันใดเล่าแห่งพระผู้อภิบาลของเจ้าทั้งสอง ที่เจ้าทั้งสองปฏิเสธ?",
+    "theme_ms": "Maka nikmat Tuhan kamu yang manakah yang kamu berdua dustakan?"
   },
   {
     "surah": 55,
@@ -11477,11 +11477,11 @@
     "ayah_to": 68,
     "total_ayahs": 1,
     "title_en": "Fruits, palm trees, and pomegranates in both Gardens",
-    "title_th": "นางฟ้าผู้ประเสริฐและโสภา",
-    "title_ms": "Bidadari Yang Mulia Dan Cantik Jelita",
+    "title_th": "ผลไม้ อินทผาลัม และทับทิมในสวนสวรรค์ทั้งสอง",
+    "title_ms": "Buah-buahan, Kurma Dan Delima Di Dalam Kedua-dua Syurga",
     "theme_en": "In both Gardens of Paradise are fruits, date-palms, and pomegranates.",
-    "theme_th": "บรรดานางฟ้า (หูรุลอัยน์) ผู้มีความประเสริฐและงดงามยิ่ง",
-    "theme_ms": "Para bidadari (Hurul Ain) yang memiliki sifat mulia serta kecantikan yang luar biasa."
+    "theme_th": "ภายในสวนสวรรค์ทั้งสองแห่งนั้นมีผลไม้นานาชนิด ต้นอินทผาลัม และผลทับทิม",
+    "theme_ms": "Di dalam kedua-dua taman syurga itu terdapat pelbagai buah-buahan, pohon kurma dan buah delima."
   },
   {
     "surah": 55,
@@ -11489,11 +11489,11 @@
     "ayah_to": 69,
     "total_ayahs": 1,
     "title_en": "Which of the favors of your Lord would you deny?",
-    "title_th": "นางฟ้าผู้สงวนตัวในพลับพลา",
-    "title_ms": "Bidadari Yang Terpelihara Di Dalam Mahligai",
+    "title_th": "ความโปรดปรานใดเล่าที่พวกเจ้าทั้งสองปฏิเสธ",
+    "title_ms": "Nikmat Tuhan Yang Manakah Yang Kamu Berdua Dustakan?",
     "theme_en": "So which of the favors of your Lord would you both deny?",
-    "theme_th": "บรรดานางฟ้าผู้สงวนตัวอย่างมิดชิดอยู่ในพลับพลา",
-    "theme_ms": "Para bidadari yang sentiasa memelihara diri dan tinggal di dalam khemah mahligai yang indah."
+    "theme_th": "แล้วความโปรดปรานอันใดเล่าแห่งพระผู้อภิบาลของเจ้าทั้งสอง ที่เจ้าทั้งสองปฏิเสธ?",
+    "theme_ms": "Maka nikmat Tuhan kamu yang manakah yang kamu berdua dustakan?"
   },
   {
     "surah": 55,
@@ -11501,11 +11501,11 @@
     "ayah_to": 70,
     "total_ayahs": 1,
     "title_en": "Good and beautiful women of Paradise",
-    "title_th": "ความงามอันน่าหลงใหล",
-    "title_ms": "Kecantikan Yang Menggoda",
+    "title_th": "หญิงสาวชาวสวนสวรรค์ผู้มีมารยาทดีและงดงาม",
+    "title_ms": "Wanita-wanita Syurga Yang Baik Lagi Cantik Jelita",
     "theme_en": "In the Gardens of Paradise are women of good character and beauty.",
-    "theme_th": "ความงามอันพร้อมสรรพทั้งรูปร่างหน้าตาและจิตใจ",
-    "theme_ms": "Kecantikan yang sempurna merangkumi keelokan rupa paras dan kesucian pekerti."
+    "theme_th": "ในสวนสวรรค์เหล่านั้นมีหญิงสาวผู้มีมารยาทอันดีงามและรูปโฉมงดงาม",
+    "theme_ms": "Di dalam taman-taman syurga itu terdapat wanita-wanita yang berakhlak baik lagi cantik jelita."
   },
   {
     "surah": 55,
@@ -11632,12 +11632,12 @@
     "ayah_from": 39,
     "ayah_to": 56,
     "total_ayahs": 18,
-    "title_en": "Punishment for the left-hand group",
-    "title_th": "การลงโทษบรรดาผู้ได้รับบันทึกทางซ้าย",
-    "title_ms": "Azab Seksaan Bagi Golongan Kiri",
-    "theme_en": "Punishment for the left-hand group",
-    "theme_th": "การลงโทษอันทารุณสำหรับบรรดาผู้ได้รับบันทึกทางซ้าย (ชาวซ้าย)",
-    "theme_ms": "Azab seksaan yang pedih bagi golongan kiri (Ashabul Syimal) di dalam neraka."
+    "title_en": "Proportion of the Right-Hand Group and Punishment for the Left-Hand Group",
+    "title_th": "สัดส่วนของชาวขวา และการลงโทษบรรดาผู้ได้รับบันทึกทางซ้าย",
+    "title_ms": "Bilangan Golongan Kanan dan Azab bagi Golongan Kiri",
+    "theme_en": "The multitude of the Companions of the Right from earlier and later peoples, followed by the severe punishment of the Companions of the Left",
+    "theme_th": "จำนวนของชาวขวาจากชนรุ่นก่อนและรุ่นหลัง และการลงโทษอันแสนสาหัสสำหรับบรรดาผู้ได้รับบันทึกทางซ้าย (ชาวซ้าย)",
+    "theme_ms": "Bilangan golongan kanan daripada umat terdahulu dan terkemudian, serta azab seksaan yang pedih bagi golongan kiri (Ashabul Syimal) di dalam neraka."
   },
   {
     "surah": 56,
@@ -12052,8 +12052,8 @@
     "ayah_from": 1,
     "ayah_to": 14,
     "total_ayahs": 14,
-    "title_en": "Dwellers of Paradise and Hell",
-    "title_th": "ชาวสวนสวรรค์และไฟนรก",
+    "title_en": "Dominion of the universe belongs to Allah",
+    "title_th": "อำนาจการปกครองเอกภพเป็นของอัลลอฮฺ",
     "title_ms": "Kerajaan Alam Semesta Milik Allah",
     "theme_en": "Kingdom of the universe belongs to Allah and Lower heaven is decorated with the lamps (stars) and Conversation between the dwellers of hell and its guards",
     "theme_th": "อำนาจแห่งเอกภพเป็นกรรมสิทธิ์ของอัลลอฮฺ และชั้นฟ้าต่ำสุดได้รับการประดับประดาด้วยดวงประทีป (ดวงดาว) และการสนทนาระหว่างชาวไฟนรกและบรรดายามเฝ้านรก",
@@ -12163,9 +12163,9 @@
     "title_en": "The Day of Judgement and the traits of the believers",
     "title_th": "ความน่าสะพรึงกลัวของวันกิยามะฮฺ",
     "title_ms": "Hari Kiamat",
-    "theme_en": "The day of judgement will be equal to fifty thousand years and Disbelievers will wish to save themselves from the punishment at the expense of their children, wives, brothers and relatives, but it will not happen",
-    "theme_th": "วันกิยามะฮฺนั้นจะยาวนานเท่ากับห้าหมื่นปี และบรรดาผู้ปฏิเสธศรัทธาจะปรารถนาไถ่ถอนตนเองจากการลงโทษด้วยบุตร ภรรยา พี่น้อง และเครือญาติของตน แต่มันจะไม่เกิดขึ้นอย่างแน่นอน",
-    "theme_ms": "Hari Kiamat yang tempohnya setaraf dengan lima puluh ribu tahun dan orang-orang kafir berangan-angan untuk menyelamatkan diri daripada azab dengan mengorbankan anak-anak, isteri-isteri, saudara-mara serta kaum keluarga mereka, namun perkara tersebut tidak akan berlaku."
+    "theme_en": "The Day of Judgement spanning fifty thousand years when the disbelievers wish to ransom themselves with their families and everyone on earth to no avail, and the qualities of the believers who maintain prayer and are honored in Paradise",
+    "theme_th": "วันกิยามะฮฺที่ยาวนานเท่ากับห้าหมื่นปีซึ่งผู้กระทำผิดปรารถนาจะไถ่ตนเองจากการลงโทษด้วยครอบครัวและคนทั้งแผ่นดินแต่ไม่อาจรอดพ้นได้ และคุณลักษณะของผู้ศรัทธาที่ดำรงละหมาดซึ่งจะได้รับเกียรติในสวนสวรรค์",
+    "theme_ms": "Hari Kiamat yang tempohnya setaraf lima puluh ribu tahun ketika orang kafir ingin menebus diri dengan keluarga dan seluruh penduduk bumi namun gagal, serta sifat-sifat orang beriman yang memelihara solat dan dimuliakan di dalam Syurga."
   },
   {
     "surah": 70,
@@ -12246,10 +12246,10 @@
     "total_ayahs": 19,
     "title_en": "Allah's command regarding the night prayer",
     "title_th": "พระบัญชาเกี่ยวกับการละหมาดยามค่ำคืน",
-    "title_ms": "Perintah Allah Kepada Nabi Agar Tidak Berdiri Solat Sepanjang Malam",
+    "title_ms": "Perintah Allah kepada Nabi Mengenai Solat Malam",
     "theme_en": "Allah ordered the Prophet not to stand in prayer the whole night and Those who oppose the Prophet will be treated with heavy fetters and blazing fire and Al-Quran is a reminder for those who want to find the Right Way",
-    "theme_th": "อัลลอฮฺทรงบัญชาท่านนบีมิให้ยืนละหมาดตลอดทั้งคืน และบรรดาผู้ที่ต่อต้านท่านนบีจะถูกลงโทษด้วยโซ่ตรวนอันหนักหน่วงและไฟนรกที่โชติช่วง และอัลกุรอานคือข้อเตือนใจสำหรับผู้ที่ต้องการหาทางนำที่ถูกต้อง",
-    "theme_ms": "Allah memerintahkan Nabi supaya tidak berdiri solat sepanjang malam dan mereka yang menentang Nabi akan dikenakan pasungan yang berat serta api yang marak, dan Al-Quran adalah peringatan bagi sesiapa yang ingin mencari jalan yang benar."
+    "theme_th": "อัลลอฮฺทรงบัญชาท่านนบีให้ยืนละหมาดในยามค่ำคืนโดยไม่ต้องยืนตลอดทั้งคืน และบรรดาผู้ที่ต่อต้านท่านนบีจะถูกลงโทษด้วยโซ่ตรวนอันหนักหน่วงและไฟนรกที่โชติช่วง และอัลกุรอานคือข้อเตือนใจสำหรับผู้ที่ต้องการหาทางนำที่ถูกต้อง",
+    "theme_ms": "Allah memerintahkan Nabi supaya mendirikan solat malam kecuali sedikit daripadanya, dan mereka yang menentang Nabi akan dikenakan belenggu yang berat serta api yang marak, dan Al-Quran adalah peringatan bagi sesiapa yang ingin mencari jalan yang benar."
   },
   {
     "surah": 73,
