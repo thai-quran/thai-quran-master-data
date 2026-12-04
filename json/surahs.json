@@ -129,7 +129,7 @@
     "id": 15,
     "name_ar": "الحجر",
     "name_en": "Al-Hijr",
-    "name_th": "อัล-หิญร์",
+    "name_th": "อัล-ฮิจรฺ",
     "revelation_place": "makkah",
     "total_verses": 99,
     "page_start": 262
@@ -201,7 +201,7 @@
     "id": 23,
     "name_ar": "المؤمنون",
     "name_en": "Al-Mu'minun",
-    "name_th": "อัล-มุอ์มินูน",
+    "name_th": "อัล-มุอฺมินูน",
     "revelation_place": "makkah",
     "total_verses": 118,
     "page_start": 341
@@ -948,7 +948,7 @@
     "id": 106,
     "name_ar": "قريش",
     "name_en": "Quraysh",
-    "name_th": "กุรอยช์",
+    "name_th": "กุเรช",
     "revelation_place": "makkah",
     "total_verses": 4,
     "page_start": 602
