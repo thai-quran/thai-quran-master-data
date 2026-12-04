@@ -3461,10 +3461,10 @@
     "ayah_to": 69,
     "total_ayahs": 3,
     "title_en": "Rasool's mission is to deliver",
-    "title_th": "ภารกิจของรอซูลคือการเผยแผ่สาสน์",
+    "title_th": "ภารกิจของรอซูลคือการเผยแผ่สาส์น",
     "title_ms": "Tanggungjawab Rasulullah Menyampaikan Risalah Ilahi",
     "theme_en": "Rasool's mission is to deliver Allah's Message",
-    "theme_th": "ภารกิจของรอซูลคือการเผยแผ่สาสน์ของอัลลอฮฺ",
+    "theme_th": "ภารกิจของรอซูลคือการเผยแผ่สาส์นของอัลลอฮฺ",
     "theme_ms": "Kewajipan mutlak Nabi Muhammad s.a.w. dalam menyampaikan amanah risalah Allah kepada seluruh umat"
   },
   {
@@ -3548,7 +3548,7 @@
     "title_th": "การห้ามสิ่งมึนเมาและการพนัน",
     "title_ms": "Pengharaman Khamar, Judi, Berhala dan Tenung Nasib",
     "theme_en": "Prohibition of intoxicants (liquor and drugs) and gambling and Rasool's duty is only to pass on the Message of Allah",
-    "theme_th": "การห้ามสิ่งมึนเมา สุรา และการพนัน และหน้าที่ของท่านรอซูลเป็นเพียงการเผยแผ่สาสน์",
+    "theme_th": "การห้ามสิ่งมึนเมา สุรา และการพนัน และหน้าที่ของท่านรอซูลเป็นเพียงการเผยแผ่สาส์น",
     "theme_ms": "Perintah tegas mengharamkan arak, judi, pemujaan berhala, dan tenung nasib sebagai amalan syaitan yang merosakkan"
   },
   {
@@ -6884,7 +6884,7 @@
     "title_th": "นบีมูซาเดินทางเพื่อแสวงหาความรู้",
     "title_ms": "Nabi Musa bermusafir untuk mencari ilmu",
     "theme_en": "Prophet Musa travelled to find Khizer to learn some of the knowledge given to him by Allah Almighty and Khizer warned Musa that he would not be able to bear with him",
-    "theme_th": "นบีมูซาเดินทางเพื่อไปพบกับท่านคอฎิร เพื่อเรียนรู้วิชาความรู้ส่วนหนึ่งที่อัลลอฮฺผู้ทรงเกรียงไกรได้ทรงประทานแก่เขา และท่านคอฎิรได้เตือนนบีมูซาว่าท่านจะไม่สามารถอดทนอยู่ร่วมกับเขาได้",
+    "theme_th": "นบีมูซาเดินทางเพื่อไปพบกับท่านเคาะฎิร เพื่อเรียนรู้วิชาความรู้ส่วนหนึ่งที่อัลลอฮฺผู้ทรงเกรียงไกรได้ทรงประทานแก่เขา และท่านเคาะฎิรได้เตือนนบีมูซาว่าท่านจะไม่สามารถอดทนอยู่ร่วมกับเขาได้",
     "theme_ms": "Nabi Musa bermusafir untuk menemui Nabi Khidir bagi mempelajari sebahagian daripada ilmu yang dikurniakan Allah kepadanya, lalu Nabi Khidir memberi amaran kepada Nabi Musa bahawa baginda tidak akan mampu bersabar bersamanya"
   },
   {
@@ -6896,7 +6896,7 @@
     "title_th": "นบีมูซาไม่สามารถอดทนระงับข้อซักถามได้",
     "title_ms": "Ujian kesabaran Nabi Musa a.s.",
     "theme_en": "Prophet Musa could not resist questioning Khizer when he made a hole in boat, and when he killed a boy with no apparent reason",
-    "theme_th": "นบีมูซาไม่สามารถอดทนระงับการซักถามท่านคอฎิรได้ เมื่อท่านเจาะเรือและสังหารเด็กชายโดยไม่มีเหตุผลชัดเจน",
+    "theme_th": "นบีมูซาไม่สามารถอดทนระงับการซักถามท่านเคาะฎิรได้ เมื่อท่านเจาะเรือและสังหารเด็กชายโดยไม่มีเหตุผลชัดเจน",
     "theme_ms": "Nabi Musa a.s. teruji kesabarannya apabila melihat perbuatan Nabi Khidir a.s. melubangkan bahtera dan membunuh seorang anak muda"
   },
   {
@@ -6908,7 +6908,7 @@
     "title_th": "นบีมูซา",
     "title_ms": "Kisah Nabi Musa a.s.",
     "theme_en": "Story of Prophet Musa and Khizer",
-    "theme_th": "เรื่องราวของนบีมูซาและอัลคอฎิร",
+    "theme_th": "เรื่องราวของนบีมูซาและอัลเคาะฎิร",
     "theme_ms": "Kisah pertemuan antara Nabi Musa a.s. dan Nabi Khidir a.s."
   },
   {
@@ -10661,10 +10661,10 @@
     "ayah_to": 26,
     "total_ayahs": 6,
     "title_en": "Nation of A'd rejected Allah's message",
-    "title_th": "ประชาชาติอ๊าดปฏิเสธสาสน์ของอัลลอฮฺ",
+    "title_th": "ประชาชาติอ๊าดปฏิเสธสาส์นของอัลลอฮฺ",
     "title_ms": "Kisah Kaum 'Ad yang Ingkar",
     "theme_en": "Nation of 'Ad rejected Allah's message, and as a result they faced destruction",
-    "theme_th": "ประชาชาติอ๊าดได้ปฏิเสธสาสน์ของอัลลอฮฺ ผลลัพธ์คือพวกเขาต้องเผชิญกับความพินาศ",
+    "theme_th": "ประชาชาติอ๊าดได้ปฏิเสธสาส์นของอัลลอฮฺ ผลลัพธ์คือพวกเขาต้องเผชิญกับความพินาศ",
     "theme_ms": "Kaum 'Ad menolak risalah Allah dan kesudahannya mereka dibinasakan"
   },
   {
@@ -10697,10 +10697,10 @@
     "ayah_to": 35,
     "total_ayahs": 1,
     "title_en": "Keep on passing the message",
-    "title_th": "จงอดทนและเผยแผ่สาสน์ต่อไป",
+    "title_th": "จงอดทนและเผยแผ่สาส์นต่อไป",
     "title_ms": "Bersabar dalam Dakwah",
     "theme_en": "Keep on passing the message of Allah and bear the disbelievers with patience",
-    "theme_th": "จงอดทนเผยแผ่สาสน์ของอัลลอฮฺต่อไปและมีความอดทนต่อบรรดาผู้ปฏิเสธศรัทธา",
+    "theme_th": "จงอดทนเผยแผ่สาส์นของอัลลอฮฺต่อไปและมีความอดทนต่อบรรดาผู้ปฏิเสธศรัทธา",
     "theme_ms": "Perintah agar bersabar dalam menyampaikan risalah Allah seperti kesabaran rasul-rasul terdahulu"
   },
   {
@@ -12185,10 +12185,10 @@
     "ayah_to": 20,
     "total_ayahs": 20,
     "title_en": "Prophet Nuh's preaching",
-    "title_th": "การเผยแผ่สาสน์ของนบีนูฮฺ",
+    "title_th": "การเผยแผ่สาส์นของนบีนูฮฺ",
     "title_ms": "Dakwah Nabi Nuh a.s.",
     "theme_en": "Prophet Nuh's preaching and submission to Allah after exhausting all his efforts",
-    "theme_th": "การเผยแผ่สาสน์และการวิงวอนต่ออัลลอฮฺของนบีนูฮฺภายหลังจากความพยายามอันยาวนานของท่าน",
+    "theme_th": "การเผยแผ่สาส์นและการวิงวอนต่ออัลลอฮฺของนบีนูฮฺภายหลังจากความพยายามอันยาวนานของท่าน",
     "theme_ms": "Usaha dakwah Nabi Nuh a.s. serta kesabarannya menyeru kaumnya kepada Allah setelah pelbagai ikhtiar dilakukan."
   },
   {
@@ -12236,7 +12236,7 @@
     "title_th": "ขอบเขตอำนาจของบรรดารอซูล",
     "title_ms": "Para Rasul Tidak Memiliki Kuasa",
     "theme_en": "Rasools do not have the power to harm or benefit anyone, their mission is just to convey Allah's message, and only Allah knows the unseen, which He reveals to whom He chooses from among His messengers",
-    "theme_th": "บรรดารอซูลไม่มีอำนาจในการให้คุณหรือให้โทษแก่ผู้ใด หน้าที่ของท่านมีเพียงการเผยแผ่สาสน์ของอัลลอฮฺเท่านั้น และมีเพียงอัลลอฮฺที่ทรงรู้สิ่งเร้นลับ พระองค์ทรงเปิดเผยมันแก่ผู้ที่พระองค์ทรงประสงค์จากบรรดารอซูลของพระองค์",
+    "theme_th": "บรรดารอซูลไม่มีอำนาจในการให้คุณหรือให้โทษแก่ผู้ใด หน้าที่ของท่านมีเพียงการเผยแผ่สาส์นของอัลลอฮฺเท่านั้น และมีเพียงอัลลอฮฺที่ทรงรู้สิ่งเร้นลับ พระองค์ทรงเปิดเผยมันแก่ผู้ที่พระองค์ทรงประสงค์จากบรรดารอซูลของพระองค์",
     "theme_ms": "Para rasul tidak berkuasa mendatangkan mudarat atau manfaat kepada sesiapa pun, tugas mereka hanyalah menyampaikan risalah Allah dan hanya Allah yang Maha Mengetahui perkara ghaib, serta Dia menyatakan perkara ghaib tersebut kepada sesiapa yang diredhai-Nya daripada kalangan rasul."
   },
   {
