@@ -20,7 +20,7 @@
     "title_th": "อัลกุรอานคือทางนำ",
     "title_ms": "Al-Quran Sebagai Petunjuk",
     "theme_en": "Claim of Al-Quran that there it contains no doubtful statement and Al-Quran is a guide for those who are God-conscious",
-    "theme_th": "การยืนยันว่าอัลกุรอานไม่มีข้อเคลือบแคลงสงสัยใดๆ และเป็นทางนำสำหรับบรรดาผู้ยำเกรง",
+    "theme_th": "การยืนยันว่าอัลกุรอานไม่มีข้อเคลือบแคลงสงสัยใด ๆ และเป็นทางนำสำหรับบรรดาผู้ยำเกรง",
     "theme_ms": "Penegasan bahawa Al-Quran tidak mengandungi sebarang keraguan dan merupakan petunjuk bagi orang-orang yang bertakwa."
   },
   {
@@ -236,7 +236,7 @@
     "title_th": "บรรดาผู้กระทำผิดจะไร้ซึ่งทางรอดในวันกิยามะฮฺ",
     "title_ms": "Orang-orang Zalim Tiada Penyelamat",
     "theme_en": "Criminals will find no way out on the Day of Judgement",
-    "theme_th": "บรรดาผู้กระทำผิดจะไม่มีทางช่วยเหลือใดๆ ได้ในวันกิยามะฮฺ",
+    "theme_th": "บรรดาผู้กระทำผิดจะไม่มีทางช่วยเหลือใด ๆ ได้ในวันกิยามะฮฺ",
     "theme_ms": "Golongan yang berdosa tidak akan mendapat pembelaan pada Hari Kiamat"
   },
   {
@@ -512,7 +512,7 @@
     "title_th": "ความเป็นปฏิปักษ์ของพวกเขาต่อมลาอิกะฮฺญิบรีล",
     "title_ms": "Permusuhan terhadap Malaikat Jibril",
     "theme_en": "Their animosity for Gabriel and other angels",
-    "theme_th": "ความเป็นปฏิปักษ์ของพวกเขาที่มีต่อมลาอิกะฮฺญิบรีลและมลาอิกะฮฺท่านอื่นๆ",
+    "theme_th": "ความเป็นปฏิปักษ์ของพวกเขาที่มีต่อมลาอิกะฮฺญิบรีลและมลาอิกะฮฺท่านอื่น ๆ",
     "theme_ms": "Permusuhan golongan Yahudi terhadap Malaikat Jibril dan malaikat-malaikat lain"
   },
   {
@@ -896,7 +896,7 @@
     "title_th": "อัลลอฮฺจะทรงทดสอบความศรัทธาของบรรดาผู้ศรัทธา",
     "title_ms": "Ujian Terhadap Orang yang Beriman",
     "theme_en": "Allah will test the Believer's belief",
-    "theme_th": "อัลลอฮฺจะทรงทดสอบความศรัทธาของบรรดาผู้ศรัทธาด้วยบททดสอบต่างๆ",
+    "theme_th": "อัลลอฮฺจะทรงทดสอบความศรัทธาของบรรดาผู้ศรัทธาด้วยบททดสอบต่าง ๆ",
     "theme_ms": "Allah menguji orang mukmin dengan kesusahan serta berita gembira untuk yang sabar"
   },
   {
@@ -932,7 +932,7 @@
     "title_th": "สัญญาณจากธรรมชาติในการตระหนักรู้ถึงอัลลอฮฺ",
     "title_ms": "Tanda-tanda alam untuk mengenali Allah",
     "theme_en": "Signs from nature to recognize Allah",
-    "theme_th": "สัญญาณต่างๆ ในธรรมชาติเพื่อการเรียนรู้และตระหนักถึงพระอานุภาพของอัลลอฮฺ",
+    "theme_th": "สัญญาณต่าง ๆ ในธรรมชาติเพื่อการเรียนรู้และตระหนักถึงพระอานุภาพของอัลลอฮฺ",
     "theme_ms": "Tanda-tanda kekuasaan Allah pada alam semesta untuk mengenali Pencipta"
   },
   {
@@ -1352,7 +1352,7 @@
     "title_th": "ไม่มีข้อจำกัดในการแต่งงานใหม่",
     "title_ms": "Kebebasan Berkahwin Semula bagi Wanita Dicerai",
     "theme_en": "There is no restriction on divorcees to remarry",
-    "theme_th": "ไม่มีข้อจำกัดใดๆ ในการที่สตรีที่ถูกหย่าจะแต่งงานใหม่กับสามีเก่า",
+    "theme_th": "ไม่มีข้อจำกัดใด ๆ ในการที่สตรีที่ถูกหย่าจะแต่งงานใหม่กับสามีเก่า",
     "theme_ms": "Larangan menghalang wanita yang diceraikan daripada berkahwin semula dengan bakal suami pilihan mereka secara sah"
   },
   {
@@ -1529,10 +1529,10 @@
     "ayah_to": 257,
     "total_ayahs": 2,
     "title_en": "There is no compulsion in religion",
-    "title_th": "ไม่มีการบังคับใดๆ ในศาสนา",
+    "title_th": "ไม่มีการบังคับใด ๆ ในศาสนา",
     "title_ms": "Tiada paksaan dalam agama",
     "theme_en": "There is no compulsion in religion and Wali of Allah vs Wali of Shaitan",
-    "theme_th": "ไม่มีการบังคับใดๆ ในศาสนา และการเปรียบเทียบระหว่างวะลี (ผู้ปกป้อง) ของอัลลอฮฺกับวะลีของชัยฏอน",
+    "theme_th": "ไม่มีการบังคับใด ๆ ในศาสนา และการเปรียบเทียบระหว่างวะลี (ผู้ปกป้อง) ของอัลลอฮฺกับวะลีของชัยฏอน",
     "theme_ms": "Tiada paksaan dalam menganut agama Islam serta perbandingan antara Wali Allah dan wali Syaitan"
   },
   {
@@ -1892,7 +1892,7 @@
     "title_th": "การกำเนิดของนบีอีซาและปาฏิหาริย์ของท่าน",
     "title_ms": "Kelahiran Nabi Isa a.s. dan mukjizatnya",
     "theme_en": "Birth of Isa (Jesus) son of Maryem and Miracles given to Isa (Jesus)",
-    "theme_th": "การกำเนิดของนบีอีซาบุตรของมัรยัม และปาฏิหาริย์ต่างๆ ที่อัลลอฮฺทรงประทานแก่ท่าน",
+    "theme_th": "การกำเนิดของนบีอีซาบุตรของมัรยัม และปาฏิหาริย์ต่าง ๆ ที่อัลลอฮฺทรงประทานแก่ท่าน",
     "theme_ms": "Kelahiran Nabi Isa a.s. putera Maryam serta pelbagai mukjizat yang dikurniakan kepadanya"
   },
   {
@@ -2012,7 +2012,7 @@
     "title_th": "ศาสนาเดียวที่ได้รับการยอมรับ ณ ที่อัลลอฮฺ",
     "title_ms": "Islam satu-satunya agama yang diterima di sisi Allah",
     "theme_en": "No religion is acceptable to Allah other than Al-Islam",
-    "theme_th": "ไม่มีศาสนาใดๆ เป็นที่ยอมรับ ณ ที่อัลลอฮฺ นอกจากอิสลามเท่านั้น",
+    "theme_th": "ไม่มีศาสนาใด ๆ เป็นที่ยอมรับ ณ ที่อัลลอฮฺ นอกจากอิสลามเท่านั้น",
     "theme_ms": "Tiada sebarang agama yang diterima di sisi Allah melainkan agama Islam"
   },
   {
@@ -2393,10 +2393,10 @@
     "ayah_to": 194,
     "total_ayahs": 5,
     "title_en": "Signs from Nature",
-    "title_th": "สัญญาณต่างๆ ในธรรมชาติและการวิงวอน",
+    "title_th": "สัญญาณต่าง ๆ ในธรรมชาติและการวิงวอน",
     "title_ms": "Tanda kekuasaan Allah pada alam dan doa mukmin",
     "theme_en": "Signs from Nature and Supplication of the believers",
-    "theme_th": "สัญญาณต่างๆ ในการสร้างสรรค์ของธรรมชาติและการวิงวอนขอพรของบรรดาผู้ศรัทธา",
+    "theme_th": "สัญญาณต่าง ๆ ในการสร้างสรรค์ของธรรมชาติและการวิงวอนขอพรของบรรดาผู้ศรัทธา",
     "theme_ms": "Tanda-tanda kebesaran Allah pada penciptaan langit dan bumi, serta doa munajat orang-orang yang berakal (Ulul Albab)."
   },
   {
@@ -3572,7 +3572,7 @@
     "title_th": "สิ่งอันศักดิ์สิทธิ์และบทบัญญัติแห่งฮัจญ์",
     "title_ms": "Kesyukuran Terhadap Syariat Kaabah dan Bulan-Bulan Haram",
     "theme_en": "Sacred elements of Hajj",
-    "theme_th": "บัญญัติอันศักดิ์สิทธิ์และพิธีกรรมต่างๆ ของการประกอบพิธีฮัจญ์",
+    "theme_th": "บัญญัติอันศักดิ์สิทธิ์และพิธีกรรมต่าง ๆ ของการประกอบพิธีฮัจญ์",
     "theme_ms": "Hikmah penetapan Kaabah, Baitulharam, dan bulan-bulan suci sebagai pusat ketenangan serta pengabdian diri kepada Allah"
   },
   {
@@ -3704,7 +3704,7 @@
     "title_th": "การปฏิเสธท่านนบีมุฮัมมัด (ซ.ล.)",
     "title_ms": "Pendustaan terhadap Nabi Muhammad s.a.w.",
     "theme_en": "Those who deny Prophet Muhammad, in fact deny Allah's revelations",
-    "theme_th": "บรรดาผู้ที่ปฏิเสธท่านนบีมุฮัมมัด (ซ.ล.) แท้จริงแล้วพวกเขากำลังปฏิเสธโองการต่างๆ ของอัลลอฮฺ",
+    "theme_th": "บรรดาผู้ที่ปฏิเสธท่านนบีมุฮัมมัด (ซ.ล.) แท้จริงแล้วพวกเขากำลังปฏิเสธโองการต่าง ๆ ของอัลลอฮฺ",
     "theme_ms": "Golongan yang mendustakan Nabi Muhammad s.a.w. sebenarnya sedang mengingkari ayat-ayat keterangan Allah."
   },
   {
@@ -3716,7 +3716,7 @@
     "title_th": "ผู้ที่สดับฟังย่อมยอมรับสัจธรรม",
     "title_ms": "Penerimaan terhadap Kebenaran",
     "theme_en": "Those who listen will accept the Truth and Use your common sense to learn from the signs of nature and Do you not call Allah alone in real distress?",
-    "theme_th": "บรรดาผู้ที่สดับฟังย่อมยอมรับสัจธรรม และจงใช้สามัญสำนึกของพวกท่านเพื่อเรียนรู้จากสัญญาณต่างๆ ของธรรมชาติ และพวกท่านมิได้วิงวอนต่ออัลลอฮฺแต่องค์เดียวดอกหรือยามเมื่อประสบภัยพิบัติอย่างแท้จริง",
+    "theme_th": "บรรดาผู้ที่สดับฟังย่อมยอมรับสัจธรรม และจงใช้สามัญสำนึกของพวกท่านเพื่อเรียนรู้จากสัญญาณต่าง ๆ ของธรรมชาติ และพวกท่านมิได้วิงวอนต่ออัลลอฮฺแต่องค์เดียวดอกหรือยามเมื่อประสบภัยพิบัติอย่างแท้จริง",
     "theme_ms": "Hanya mereka yang mendengar dengan teliti akan menerima kebenaran, seruan menggunakan akal fikiran untuk mengambil iktibar daripada tanda-tanda kebesaran alam, serta pertanyaan adakah kamu hanya menyeru Allah ketika berada dalam kesusahan yang sebenar"
   },
   {
@@ -3800,7 +3800,7 @@
     "title_th": "ข้อห้ามในการนั่งร่วมวงกับผู้เย้ยหยันโองการ",
     "title_ms": "Larangan Bermajlis dengan Penentang Agama",
     "theme_en": "Do not sit with those who argue about Allah's revelations",
-    "theme_th": "อย่านั่งร่วมวงกับบรรดาผู้ที่จ้วงจาบหรือโต้เถียงในทางปฏิเสธโองการต่างๆ ของอัลลอฮฺ",
+    "theme_th": "อย่านั่งร่วมวงกับบรรดาผู้ที่จ้วงจาบหรือโต้เถียงในทางปฏิเสธโองการต่าง ๆ ของอัลลอฮฺ",
     "theme_ms": "Larangan duduk bersama golongan yang memperlekehkan ayat-ayat Allah."
   },
   {
@@ -4004,7 +4004,7 @@
     "title_th": "บรรดาผู้ตั้งภาคีให้ความสำคัญแก่บรรดาภาคีของพวกเขาเหนือกว่าอัลลอฮฺ",
     "title_ms": "Sikap orang musyrik terhadap tuhan sembahan mereka",
     "theme_en": "Mushrikin give their deities preference over Allah and Mushrikin falsely attribute their self-imposed prohibitions to Allah",
-    "theme_th": "บรรดาผู้ตั้งภาคี (มุชริกีน) ให้ความสำคัญแก่บรรดาพระเจ้าของพวกเขาเหนือกว่าอัลลอฮฺ และพวกเขากล่าวเท็จใส่อัลลอฮฺเกี่ยวกับข้อห้ามต่างๆ ที่พวกเขาบัญญัติขึ้นเอง",
+    "theme_th": "บรรดาผู้ตั้งภาคี (มุชริกีน) ให้ความสำคัญแก่บรรดาพระเจ้าของพวกเขาเหนือกว่าอัลลอฮฺ และพวกเขากล่าวเท็จใส่อัลลอฮฺเกี่ยวกับข้อห้ามต่าง ๆ ที่พวกเขาบัญญัติขึ้นเอง",
     "theme_ms": "Golongan musyrik mengutamakan sekutu-sekutu mereka berbanding Allah serta mengada-adakan pendustaan terhadap Allah mengenai pengharaman yang mereka cipta sendiri."
   },
   {
@@ -4064,7 +4064,7 @@
     "title_th": "บทบัญญัติข้อห้ามอันเป็นรากฐานสำคัญในศาสนาอิสลาม",
     "title_ms": "Prinsip asas larangan dalam Islam",
     "theme_en": "In Islam forbidden things are based on fundamental moral principles",
-    "theme_th": "สิ่งต้องห้ามต่างๆ ในศาสนาอิสลามมีรากฐานอยู่บนหลักการทางศีลธรรมอันมั่นคงและคุณธรรมขั้นพื้นฐาน",
+    "theme_th": "สิ่งต้องห้ามต่าง ๆ ในศาสนาอิสลามมีรากฐานอยู่บนหลักการทางศีลธรรมอันมั่นคงและคุณธรรมขั้นพื้นฐาน",
     "theme_ms": "Perintah-perintah asas dan larangan moral yang agung serta prinsip syariat Islam yang lurus."
   },
   {
@@ -4073,10 +4073,10 @@
     "ayah_to": 158,
     "total_ayahs": 4,
     "title_en": "The Book of Allah has come to you for your guidance",
-    "title_th": "คัมภีร์ของอัลลอฮฺคือทางนำที่ไม่มีข้อแก้ตัวใดๆ อีก",
+    "title_th": "คัมภีร์ของอัลลอฮฺคือทางนำที่ไม่มีข้อแก้ตัวใด ๆ อีก",
     "title_ms": "Kitab Al-Quran sebagai panduan hidup",
     "theme_en": "The Book of Allah has come to you for your guidance so that there may be no excuse about the true Word of Allah",
-    "theme_th": "คัมภีร์อัลกุรอานอันจำรัสแห่งอัลลอฮฺได้ถูกประทานลงมาเป็นทางนำแก่พวกท่าน เพื่อมิให้มีข้ออ้างใดๆ หลงเหลืออยู่อีกเกี่ยวกับพระดำรัสอันสัจจริงของพระองค์",
+    "theme_th": "คัมภีร์อัลกุรอานอันจำรัสแห่งอัลลอฮฺได้ถูกประทานลงมาเป็นทางนำแก่พวกท่าน เพื่อมิให้มีข้ออ้างใด ๆ หลงเหลืออยู่อีกเกี่ยวกับพระดำรัสอันสัจจริงของพระองค์",
     "theme_ms": "Al-Quran diturunkan sebagai Kitab panduan yang penuh keberkatan agar manusia tidak mempunyai hujah menolak kebenaran."
   },
   {
@@ -4088,7 +4088,7 @@
     "title_th": "การแตกแยกออกเป็นนิกายและกลุ่มเหล่าในศาสนา",
     "title_ms": "Larangan memecah-belahkan agama",
     "theme_en": "Those who divide the religion into sects are not Muslims",
-    "theme_th": "บรรดาผู้ที่แบ่งแยกศาสนาออกเป็นนิกายต่างๆ และกลายเป็นพวกพ้อง ท่านนบีหาได้มีส่วนเกี่ยวข้องใดๆ กับพวกเขาไม่",
+    "theme_th": "บรรดาผู้ที่แบ่งแยกศาสนาออกเป็นนิกายต่าง ๆ และกลายเป็นพวกพ้อง ท่านนบีหาได้มีส่วนเกี่ยวข้องใด ๆ กับพวกเขาไม่",
     "theme_ms": "Amaran keras terhadap mereka yang memecah-belahkan agama Islam kepada pelbagai puak dan mazhab."
   },
   {
@@ -4520,7 +4520,7 @@
     "title_th": "อุทาหรณ์ของบรรดาผู้ปฏิเสธ",
     "title_ms": "Perumpamaan Orang-orang yang Mendustakan",
     "theme_en": "Example of those who deny Allah's revelations",
-    "theme_th": "อุทาหรณ์ของบรรดาผู้ที่ปฏิเสธโองการต่างๆ ของอัลลอฮฺ",
+    "theme_th": "อุทาหรณ์ของบรรดาผู้ที่ปฏิเสธโองการต่าง ๆ ของอัลลอฮฺ",
     "theme_ms": "Perumpamaan golongan yang mendustakan ayat-ayat Allah"
   },
   {
@@ -4544,7 +4544,7 @@
     "title_th": "การเข้าใกล้ความหายนะของผู้ปฏิเสธโองการของอัลลอฮฺ",
     "title_ms": "Kehampiran Kebinasaan bagi yang Mengingkari Ayat Allah",
     "theme_en": "Those who deny Allah's revelations are drawing closer to destruction and Prophet himself has no power to benefit anyone or to avert any harm",
-    "theme_th": "บรรดาผู้ที่ปฏิเสธโองการต่างๆ ของอัลลอฮฺกำลังเข้าใกล้ความหายนะ และตัวนบีเองก็ไม่มีอำนาจที่จะอำนวยประโยชน์หรือปัดเป่าอันตรายใดๆ ให้แก่ผู้ใดได้",
+    "theme_th": "บรรดาผู้ที่ปฏิเสธโองการต่าง ๆ ของอัลลอฮฺกำลังเข้าใกล้ความหายนะ และตัวนบีเองก็ไม่มีอำนาจที่จะอำนวยประโยชน์หรือปัดเป่าอันตรายใด ๆ ให้แก่ผู้ใดได้",
     "theme_ms": "Orang-orang yang mengingkari ayat-ayat Allah semakin hampir kepada kebinasaan dan Nabi Muhammad (s.a.w.) sendiri tidak berkuasa untuk memberi manfaat atau menolak sebarang kemudaratan kepada sesiapa pun"
   },
   {
@@ -5033,10 +5033,10 @@
     "ayah_to": 110,
     "total_ayahs": 11,
     "title_en": "Categories of hypocrites",
-    "title_th": "ประเภทต่างๆ ของบรรดาผู้กลับกลอก",
+    "title_th": "ประเภทต่าง ๆ ของบรรดาผู้กลับกลอก",
     "title_ms": "Kategori-kategori Orang Munafik",
     "theme_en": "Categories of hypocrites and Commandment for the collection of Az-Zakah and Hypocrites' masjid for mischievous motives, called \"Masjid-e-Zirar\"",
-    "theme_th": "ประเภทต่างๆ ของบรรดาผู้กลับกลอก บทบัญญัติการจัดเก็บซะกาต และกรณีมัสยิดของบรรดาผู้กลับกลอกที่สร้างขึ้นเพื่อมุ่งร้ายซึ่งเรียกว่า มัสยิดดิรอร",
+    "theme_th": "ประเภทต่าง ๆ ของบรรดาผู้กลับกลอก บทบัญญัติการจัดเก็บซะกาต และกรณีมัสยิดของบรรดาผู้กลับกลอกที่สร้างขึ้นเพื่อมุ่งร้ายซึ่งเรียกว่า มัสยิดดิรอร",
     "theme_ms": "Kategori-kategori orang munafik, perintah pengumpulan zakat, serta kisah masjid yang dibina oleh orang-orang munafik atas dasar niat yang merosakkan, yang dinamakan \"Masjid Dirar\"."
   },
   {
@@ -5141,7 +5141,7 @@
     "ayah_to": 10,
     "total_ayahs": 5,
     "title_en": "Signs of Allah in the universe",
-    "title_th": "สัญญาณต่างๆ ของอัลลอฮฺในจักรวาล",
+    "title_th": "สัญญาณต่าง ๆ ของอัลลอฮฺในจักรวาล",
     "title_ms": "Tanda-tanda Kebesaran Allah",
     "theme_en": "There are signs of His manifestation in the creation of heaven, earth, sun, moon, day and night",
     "theme_th": "มีสัญญาณแห่งความยิ่งใหญ่ของพระองค์ในการสร้างชั้นฟ้าทั้งหลาย แผ่นดิน ดวงอาทิตย์ ดวงจันทร์ ตลอดจนกลางวันและกลางคืน",
@@ -5156,7 +5156,7 @@
     "title_th": "พฤติกรรมของบรรดาผู้ละเมิด",
     "title_ms": "Sikap Orang-orang yang Zalim",
     "theme_en": "Behavior of the wrong doers towards Allah and His revelations",
-    "theme_th": "พฤติกรรมของบรรดาผู้ละเมิดที่มีต่ออัลลอฮฺและโองการต่างๆ ของพระองค์",
+    "theme_th": "พฤติกรรมของบรรดาผู้ละเมิดที่มีต่ออัลลอฮฺและโองการต่าง ๆ ของพระองค์",
     "theme_ms": "Sikap orang-orang yang zalim terhadap Allah serta ayat-ayat keterangan-Nya"
   },
   {
@@ -5264,7 +5264,7 @@
     "title_th": "ไม่มีทางรอดพ้นสำหรับผู้ปฏิเสธศรัทธาในวันฟื้นคืนชีพ",
     "title_ms": "Tiada Jalan Lepas bagi Orang Kafir",
     "theme_en": "There shall be no way out for the unbelievers on the Day of Judgement",
-    "theme_th": "จะไม่มีทางรอดพ้นใดๆ สำหรับบรรดาผู้ปฏิเสธศรัทธาในวันแห่งการตอบแทน",
+    "theme_th": "จะไม่มีทางรอดพ้นใด ๆ สำหรับบรรดาผู้ปฏิเสธศรัทธาในวันแห่งการตอบแทน",
     "theme_ms": "Tiada jalan keselamatan bagi orang-orang kafir pada Hari Pembalasan"
   },
   {
@@ -5321,10 +5321,10 @@
     "ayah_to": 82,
     "total_ayahs": 9,
     "title_en": "Rasools were sent to the descendants of Prophet Nuh",
-    "title_th": "การส่งบรรดารอซูลไปยังกลุ่มชนต่างๆ รวมถึงนบีมูซากับฟิรเอานฺ",
+    "title_th": "การส่งบรรดารอซูลไปยังกลุ่มชนต่าง ๆ รวมถึงนบีมูซากับฟิรเอานฺ",
     "title_ms": "Utusan Rasul kepada Kaum-kaum Terdahulu",
     "theme_en": "Rasools were sent to the descendants of Prophet Nuh - similarly Prophet Musa and Haroon were sent to Pharaoh",
-    "theme_th": "บรรดารอซูลถูกส่งไปยังกลุ่มชนต่างๆ ในทำนองเดียวกัน ท่านนบีมูซาและท่านนบีฮารูนก็ถูกส่งไปหาฟิรเอานฺ",
+    "theme_th": "บรรดารอซูลถูกส่งไปยังกลุ่มชนต่าง ๆ ในทำนองเดียวกัน ท่านนบีมูซาและท่านนบีฮารูนก็ถูกส่งไปหาฟิรเอานฺ",
     "theme_ms": "Pengutusan para rasul kepada kaum-kaum, serta kisah Nabi Musa a.s. dan Nabi Harun a.s. kepada Firaun"
   },
   {
@@ -5984,7 +5984,7 @@
     "title_th": "รอซูลไม่มีอำนาจนำปาฏิหาริย์มาได้เอง",
     "title_ms": "Rasul Tidak Berkuasa Mendatangkan Mukjizat Sendiri",
     "theme_en": "Rasool has no power to show any miracle without the sanction of Allah and When Allah commands, there is none to reverse it and That Allah is the Master of all planning",
-    "theme_th": "รอซูลไม่มีอำนาจในการแสดงปาฏิหาริย์ใดๆ เว้นแต่ด้วยอนุมัติจากอัลลอฮฺ และเมื่ออัลลอฮฺทรงกำหนดสิ่งใด ย่อมไม่มีผู้ใดเปลี่ยนแปลงได้ และแท้จริงอัลลอฮฺทรงเป็นผู้ทรงวางแผนดียิ่ง",
+    "theme_th": "รอซูลไม่มีอำนาจในการแสดงปาฏิหาริย์ใด ๆ เว้นแต่ด้วยอนุมัติจากอัลลอฮฺ และเมื่ออัลลอฮฺทรงกำหนดสิ่งใด ย่อมไม่มีผู้ใดเปลี่ยนแปลงได้ และแท้จริงอัลลอฮฺทรงเป็นผู้ทรงวางแผนดียิ่ง",
     "theme_ms": "Rasul tidak berkuasa mendatangkan sebarang mukjizat melainkan dengan izin Allah, apabila Allah menetapkan sesuatu perintah tiada sesiapa yang dapat menolaknya, dan bahawa Allah adalah sebaik-baik Perancang segala urusan."
   },
   {
@@ -6032,7 +6032,7 @@
     "title_th": "หากมวลมนุษย์บนแผ่นดินปฏิเสธศรัทธา",
     "title_ms": "Kecukupan Allah dan Tawakal Orang Mukmin",
     "theme_en": "If all the dwellers of earth become nonbelievers, it makes no difference to Allah and In Allah let the believers put their trust",
-    "theme_th": "หากชาวแผ่นดินทั้งหมดกลายเป็นผู้ปฏิเสธศรัทธา นั่นก็จะไม่สร้างความเสียหายใดๆ ต่ออัลลอฮฺ และบรรดาผู้ศรัทธาจงมอบหมายความไว้วางใจต่อพระองค์เท่านั้น",
+    "theme_th": "หากชาวแผ่นดินทั้งหมดกลายเป็นผู้ปฏิเสธศรัทธา นั่นก็จะไม่สร้างความเสียหายใด ๆ ต่ออัลลอฮฺ และบรรดาผู้ศรัทธาจงมอบหมายความไว้วางใจต่อพระองค์เท่านั้น",
     "theme_ms": "Jika semua penduduk bumi menjadi orang-orang kafir, maka tidak ada mudaratnya bagi Allah, dan kepada Allah jualah hendaknya orang-orang mukmin bertawakal."
   },
   {
@@ -6068,7 +6068,7 @@
     "title_th": "ชัยฏอนไม่มีอำนาจบังคับเหนือมนุษย์",
     "title_ms": "Syaitan Tiada Kuasa Paksaan ke Atas Manusia",
     "theme_en": "Shaitan has no power over human beings - he only invites and people follow",
-    "theme_th": "ชัยฏอนไม่มีอำนาจใดๆ เหนือมนุษย์ นอกจากมันได้เพียงแค่กระซิบกระซาบเชิญชวนแล้วมนุษย์ตอบรับมันเอง",
+    "theme_th": "ชัยฏอนไม่มีอำนาจใด ๆ เหนือมนุษย์ นอกจากมันได้เพียงแค่กระซิบกระซาบเชิญชวนแล้วมนุษย์ตอบรับมันเอง",
     "theme_ms": "Syaitan tidak mempunyai kuasa paksaan ke atas manusia, melainkan sekadar menghasut dan manusia sendiri yang menurutinya."
   },
   {
@@ -6356,7 +6356,7 @@
     "title_th": "หากอัลลอฮฺทรงลงโทษมนุษย์",
     "title_ms": "Jika Allah Menghukum Manusia",
     "theme_en": "If Allah were to punish people for their wrongdoing, He would not leave even an animal upon the earth, and as water gives life to dead land so does the Quran to the human soul",
-    "theme_th": "หากอัลลอฮฺทรงลงโทษมนุษย์เนื่องด้วยความอธรรมของพวกเขา พระองค์ก็จะไม่ทรงปล่อยให้สิ่งมีชีวิตใดๆ เหลือรอดบนแผ่นดินเลย และเช่นเดียวกับที่น้ำทำให้แผ่นดินที่ตายแล้วกลับมีชีวิต อัลกุรอานก็ทำให้จิตใจของมนุษย์มีชีวิตเช่นกัน",
+    "theme_th": "หากอัลลอฮฺทรงลงโทษมนุษย์เนื่องด้วยความอธรรมของพวกเขา พระองค์ก็จะไม่ทรงปล่อยให้สิ่งมีชีวิตใด ๆ เหลือรอดบนแผ่นดินเลย และเช่นเดียวกับที่น้ำทำให้แผ่นดินที่ตายแล้วกลับมีชีวิต อัลกุรอานก็ทำให้จิตใจของมนุษย์มีชีวิตเช่นกัน",
     "theme_ms": "Seandainya Allah menghukum manusia kerana kezaliman mereka, nescaya Dia tidak akan membiarkan walau seekor makhluk melata pun di atas muka bumi ini, dan sebagaimana air menghidupkan bumi yang mati, demikian jugalah Al-Quran menghidupkan jiwa manusia."
   },
   {
@@ -6392,7 +6392,7 @@
     "title_th": "ยังมีสัญญาณนานาประการ",
     "title_ms": "Terdapat juga tanda-tanda kekuasaan Allah",
     "theme_en": "There are also signs of Allah in the lives of the birds and the animals",
-    "theme_th": "นอกจากนี้ยังมีสัญญาณต่างๆ ของอัลลอฮฺในธรรมชาติของนกและสรรพสัตว์",
+    "theme_th": "นอกจากนี้ยังมีสัญญาณต่าง ๆ ของอัลลอฮฺในธรรมชาติของนกและสรรพสัตว์",
     "theme_ms": "Terdapat juga tanda-tanda kekuasaan Allah pada burung-burung dan haiwan-haiwan"
   },
   {
@@ -6572,7 +6572,7 @@
     "title_th": "หากมีพระเจ้าอื่นร่วมกับอัลลอฮฺ",
     "title_ms": "Jika ada tuhan-tuhan selain Allah",
     "theme_en": "If there were other gods besides Allah, they would have tried to dethrone Him",
-    "theme_th": "หากมีพระเจ้าอื่นๆ ร่วมกับอัลลอฮฺตามที่พวกเขาอ้าง พวกมันเหล่านั้นคงจะหาทางแย่งชิงอำนาจกับพระผู้ทรงบัลลังก์ไปแล้ว",
+    "theme_th": "หากมีพระเจ้าอื่น ๆ ร่วมกับอัลลอฮฺตามที่พวกเขาอ้าง พวกมันเหล่านั้นคงจะหาทางแย่งชิงอำนาจกับพระผู้ทรงบัลลังก์ไปแล้ว",
     "theme_ms": "Seandainya ada tuhan-tuhan lain bersama Allah, nescaya tuhan-tuhan itu akan mencari jalan untuk menyaingi Tuhan Pemilik 'Arasy"
   },
   {
@@ -6605,10 +6605,10 @@
     "ayah_to": 57,
     "total_ayahs": 2,
     "title_en": "Invented gods have no power",
-    "title_th": "พระเจ้าที่ถูกอุปโลกน์ขึ้นไม่มีอำนาจใดๆ",
+    "title_th": "พระเจ้าที่ถูกอุปโลกน์ขึ้นไม่มีอำนาจใด ๆ",
     "title_ms": "Sembahan batil tidak mempunyai kuasa",
     "theme_en": "Invented gods have no power to relieve you from any distress",
-    "theme_th": "พระเจ้าที่ถูกอุปโลกน์ขึ้นไม่มีอำนาจที่จะบรรเทาความทุกข์ยากใดๆ จากพวกเจ้าได้",
+    "theme_th": "พระเจ้าที่ถูกอุปโลกน์ขึ้นไม่มีอำนาจที่จะบรรเทาความทุกข์ยากใด ๆ จากพวกเจ้าได้",
     "theme_ms": "Sembahan-sembahan batil yang diada-adakan tidak mempunyai kuasa untuk melepaskan kamu daripada sebarang kesusahan"
   },
   {
@@ -6617,10 +6617,10 @@
     "ayah_to": 60,
     "total_ayahs": 3,
     "title_en": "Why the signs are not sent",
-    "title_th": "เหตุใดจึงไม่มีการประทานสัญญาณต่างๆ",
+    "title_th": "เหตุใดจึงไม่มีการประทานสัญญาณต่าง ๆ",
     "title_ms": "Sebab mukjizat tidak diturunkan",
     "theme_en": "Why the signs are not sent to Muhammad (pbuh) like prior prophets",
-    "theme_th": "เหตุใดสัญญาณต่างๆ จึงไม่ถูกประทานแก่ท่านนบีมุฮัมมัด (ซ.ล.) เช่นเดียวกับบรรดานบีก่อนหน้านี้",
+    "theme_th": "เหตุใดสัญญาณต่าง ๆ จึงไม่ถูกประทานแก่ท่านนบีมุฮัมมัด (ซ.ล.) เช่นเดียวกับบรรดานบีก่อนหน้านี้",
     "theme_ms": "Mengapa mukjizat-mukjizat tidak diturunkan kepada Nabi Muhammad s.a.w. seperti nabi-nabi terdahulu"
   },
   {
@@ -6740,7 +6740,7 @@
     "title_th": "อัลกุรอานถูกประทานลงมาด้วยความจริง",
     "title_ms": "Al-Quran diturunkan dengan kebenaran",
     "theme_en": "Al-Quran is revealed in truth and with the truth it has come dow in sections to suit each occasion, for easy deliberation Offer Salah neither too loud nor too low a voice, adopt the middle course",
-    "theme_th": "อัลกุรอานถูกประทานลงมาด้วยความจริงและพร้อมกับความจริง มันถูกประทานลงมาเป็นช่วงๆ เพื่อให้เหมาะสมในแต่ละโอกาสสำหรับการไตร่ตรองอย่างง่ายดาย จงปฏิบัติละหมาดโดยไม่ต้องใช้เสียงดังเกินไปและไม่เบาจนเกินไป จงเลือกแนวทางสายกลาง",
+    "theme_th": "อัลกุรอานถูกประทานลงมาด้วยความจริงและพร้อมกับความจริง มันถูกประทานลงมาเป็นช่วง ๆ เพื่อให้เหมาะสมในแต่ละโอกาสสำหรับการไตร่ตรองอย่างง่ายดาย จงปฏิบัติละหมาดโดยไม่ต้องใช้เสียงดังเกินไปและไม่เบาจนเกินไป จงเลือกแนวทางสายกลาง",
     "theme_ms": "Al-Quran diturunkan dengan kebenaran dan dengannya ia turun secara beransur-ansur mengikut kesesuaian setiap peristiwa demi memudahkan perenungan, serta didirikan solat dengan suara yang tidak terlalu kuat dan tidak pula terlalu perlahan, sebaliknya mengamalkan cara yang pertengahan"
   },
   {
@@ -6869,7 +6869,7 @@
     "ayah_to": 59,
     "total_ayahs": 6,
     "title_en": "Allah has given all kinds of examples in the Quran",
-    "title_th": "อัลลอฮฺทรงยกอุทาหรณ์ต่างๆ ในอัลกุรอาน",
+    "title_th": "อัลลอฮฺทรงยกอุทาหรณ์ต่าง ๆ ในอัลกุรอาน",
     "title_ms": "Pelbagai perumpamaan dalam Al-Quran",
     "theme_en": "Allah has given all kinds of examples in the Quran, so that the people may understand His Message",
     "theme_th": "อัลลอฮฺทรงยกอุทาหรณ์นานัปการในอัลกุรอาน เพื่อให้มนุษย์ได้เข้าใจสาส์นของพระองค์",
@@ -7112,7 +7112,7 @@
     "title_th": "ดุอาอฺของนบีมูซาต่ออัลลอฮฺ",
     "title_ms": "Nabi Musa berdoa kepada Allah",
     "theme_en": "Prophet Musa prayed to Allah to open his heart, easy his task and remove the impediment from his speech so that people may understand, what he says Allah granted his request and reminded him about His favors",
-    "theme_th": "นบีมูซาได้วิงวอนดุอาอฺต่ออัลลอฮฺให้ทรงเปิดอกของเขา ทรงทำให้ภารกิจของเขาง่ายดาย และทรงแก้ปมลิ้นของเขาเพื่อให้ผู้คนเข้าใจสิ่งที่เขากล่าว ซึ่งอัลลอฮฺทรงตอบรับคำขอของเขาและทรงเตือนเขาถึงความเมตตาต่างๆ ของพระองค์",
+    "theme_th": "นบีมูซาได้วิงวอนดุอาอฺต่ออัลลอฮฺให้ทรงเปิดอกของเขา ทรงทำให้ภารกิจของเขาง่ายดาย และทรงแก้ปมลิ้นของเขาเพื่อให้ผู้คนเข้าใจสิ่งที่เขากล่าว ซึ่งอัลลอฮฺทรงตอบรับคำขอของเขาและทรงเตือนเขาถึงความเมตตาต่าง ๆ ของพระองค์",
     "theme_ms": "Nabi Musa berdoa kepada Allah agar melapangkan dadanya, memudahkan urusannya, dan meleraikan kekakuan pada lidahnya agar manusia memahami kata-katanya, lalu Allah memperkenankan permohonannya serta mengingatkannya tentang nikmat-nikmat-Nya"
   },
   {
@@ -7268,7 +7268,7 @@
     "title_th": "อัลกุรอานคือสัญญาณอันชัดแจ้งจากพระองค์",
     "title_ms": "Al-Quran Adalah Bukti yang Nyata daripada Allah",
     "theme_en": "AL-Quran is a sign from Allah so there can be no excuse for the unbelievers on the Day of Judgement",
-    "theme_th": "อัลกุรอานคือหลักฐานอันชัดแจ้งจากอัลลอฮฺ เพื่อมิให้บรรดาผู้ปฏิเสธศรัทธามีข้อแก้ตัวใดๆ ในวันพิพากษา",
+    "theme_th": "อัลกุรอานคือหลักฐานอันชัดแจ้งจากอัลลอฮฺ เพื่อมิให้บรรดาผู้ปฏิเสธศรัทธามีข้อแก้ตัวใด ๆ ในวันพิพากษา",
     "theme_ms": "Al-Quran adalah satu tanda dan bukti yang nyata daripada Allah, maka tiada lagi sebarang alasan bagi orang-orang kafir pada Hari Kiamat."
   },
   {
@@ -7760,7 +7760,7 @@
     "title_th": "ขั้นตอนการบังเกิดของมนุษย์",
     "title_ms": "Peringkat Penciptaan Insan",
     "theme_en": "Stages of human creation",
-    "theme_th": "ขั้นตอนต่างๆ ในการสร้างสรรค์มนุษย์จากดินสู่วันฟื้นคืนชีพ",
+    "theme_th": "ขั้นตอนต่าง ๆ ในการสร้างสรรค์มนุษย์จากดินสู่วันฟื้นคืนชีพ",
     "theme_ms": "Proses kejadian dan peringkat-peringkat penciptaan manusia daripada saripati tanah dan air mani hingga hari kebangkitan"
   },
   {
@@ -7769,7 +7769,7 @@
     "ayah_to": 22,
     "total_ayahs": 6,
     "title_en": "Blessings of Allah in the heavens, vegetation, and livestock",
-    "title_th": "ความโปรดปรานต่างๆ ที่อัลลอฮฺทรงประทานแก่สรรพมนุษย์",
+    "title_th": "ความโปรดปรานต่าง ๆ ที่อัลลอฮฺทรงประทานแก่สรรพมนุษย์",
     "title_ms": "Bukti Kekuasaan dan Nikmat Pemberian Allah",
     "theme_en": "Allah has made the heavens, vegetation, trees and Animals for the benefit of human beings",
     "theme_th": "อัลลอฮฺทรงสร้างชั้นฟ้า พืชพรรณ ต้นไม้ และปศุสัตว์ เพื่อเป็นประโยชน์และความโปรดปรานแก่ปวงมนุษย์",
@@ -8213,7 +8213,7 @@
     "ayah_to": 44,
     "total_ayahs": 10,
     "title_en": "Destruction of nations that rejected the Messengers",
-    "title_th": "ประชาชาติต่างๆ ที่ปฏิเสธรอซูล",
+    "title_th": "ประชาชาติต่าง ๆ ที่ปฏิเสธรอซูล",
     "title_ms": "Kebinasaan Umat Terdahulu yang Mendustakan Rasul",
     "theme_en": "All nations which rejected Allah's revelations and His Rasools were utterly destroyed and Those who have taken their desires as their gods are nothing but animals",
     "theme_th": "ทุกประชาชาติที่ปฏิเสธโองการของอัลลอฮฺและบรรดารอซูลของพระองค์ ได้ถูกทำลายล้างอย่างราบคาบ และบรรดาผู้ที่ยึดถืออารมณ์ใฝ่ต่ำเป็นพระเจ้าของตนนั้นเปรียบเสมือนปศุสัตว์ ยิ่งกว่านั้นพวกเขายังหลงผิดยิ่งกว่า",
@@ -8276,7 +8276,7 @@
     "title_th": "การแต่งตั้งนบีมูซาเป็นรอซูล",
     "title_ms": "Pelantikan Nabi Musa a.s. sebagai Rasul",
     "theme_en": "Assignment of Musa as a Rasool and his dialogue with Fir'on and Miracles of Prophet Musa",
-    "theme_th": "การแต่งตั้งนบีมูซาเป็นรอซูล บทสนทนาระหว่างท่านกับฟิรเอานฺ และปาฏิหาริย์ต่างๆ ของนบีมูซา",
+    "theme_th": "การแต่งตั้งนบีมูซาเป็นรอซูล บทสนทนาระหว่างท่านกับฟิรเอานฺ และปาฏิหาริย์ต่าง ๆ ของนบีมูซา",
     "theme_ms": "Pelantikan Nabi Musa a.s. sebagai Rasul, dialognya dengan Firaun serta mukjizat-mukjizat baginda"
   },
   {
@@ -8801,7 +8801,7 @@
     "ayah_to": 40,
     "total_ayahs": 5,
     "title_en": "Destruction of Madyan, 'Ad, Thamud, Qarun, and Fir'on",
-    "title_th": "ชะตากรรมของกลุ่มชนอ๊าดและอื่นๆ",
+    "title_th": "ชะตากรรมของกลุ่มชนอ๊าดและอื่น ๆ",
     "title_ms": "Kebinasaan Kaum 'Ad dan Tsamud",
     "theme_en": "Likewise the Nations of 'Ad, Thamud, Madyan and Fir'on rejected the Rasools of Allah, which resulted in their destruction",
     "theme_th": "ในทำนองเดียวกัน กลุ่มชนอ๊าด ษะมูด มัดยัน และฟิรเอานฺ ต่างปฏิเสธบรรดารอซูลของอัลลอฮฺ ซึ่งนำไปสู่ความพินาศของพวกเขา",
@@ -8885,7 +8885,7 @@
     "ayah_to": 27,
     "total_ayahs": 8,
     "title_en": "Creation of Man",
-    "title_th": "การสร้างมนุษย์และสัญญาณต่างๆ ของอัลลอฮฺ",
+    "title_th": "การสร้างมนุษย์และสัญญาณต่าง ๆ ของอัลลอฮฺ",
     "title_ms": "Penciptaan Manusia dan Tanda-tanda Kekuasaan Allah",
     "theme_en": "Creation of Man, his consort, heavens, earth, language, colors, sleep, quest for work, lightening, rain and growth of vegetation are all from the signs of Allah",
     "theme_th": "การสร้างมนุษย์ คู่ครอง ชั้นฟ้าทั้งหลาย แผ่นดิน ภาษา สีผิว การนอนหลับ การแสวงหาความโปรดปราน สายฟ้า ฝน และการเจริญเติบโตของพืชพรรณ ล้วนเป็นสัญญาณอันบ่งบอกถึงอำนาจของอัลลอฮฺ",
@@ -8900,7 +8900,7 @@
     "title_th": "ผู้ละเมิดถูกชี้นำด้วยอารมณ์ใฝ่ต่ำ",
     "title_ms": "Orang Zalim Mengikut Hawa Nafsu",
     "theme_en": "Wrongdoers are led by their own appetites without real knowledge and  True faith and the nature of sects",
-    "theme_th": "บรรดาผู้อธรรมถูกชี้นำด้วยความใคร่ของตนเองโดยปราศจากความรู้ที่ถูกต้อง พร้อมทั้งกล่าวถึงศรัทธาที่แท้จริงและธรรมชาติของกลุ่มนิกายต่างๆ",
+    "theme_th": "บรรดาผู้อธรรมถูกชี้นำด้วยความใคร่ของตนเองโดยปราศจากความรู้ที่ถูกต้อง พร้อมทั้งกล่าวถึงศรัทธาที่แท้จริงและธรรมชาติของกลุ่มนิกายต่าง ๆ",
     "theme_ms": "Orang-orang yang zalim mengikut hawa nafsu mereka tanpa berpandukan ilmu, serta penjelasan mengenai agama yang benar dan sifat perpecahan."
   },
   {
@@ -9053,7 +9053,7 @@
     "ayah_to": 11,
     "total_ayahs": 11,
     "title_en": "AL-Quran is beyond all doubts",
-    "title_th": "อัลกุรอานคือคัมภีร์ที่ปราศจากความเคลือบแคลงสงสัยใดๆ",
+    "title_th": "อัลกุรอานคือคัมภีร์ที่ปราศจากความเคลือบแคลงสงสัยใด ๆ",
     "title_ms": "Al-Quran Kitab yang Tiada Keraguan",
     "theme_en": "AL-Quran is beyond all doubts, revealed to Muhammad, so that he may warn those people to whom no Warner has come before",
     "theme_th": "อัลกุรอานถูกประทานลงมาแก่ท่านนบีมุฮัมมัด (ซ.ล.) อย่างปราศจากข้อสงสัย เพื่อให้ท่านตักเตือนกลุ่มชนที่ยังไม่เคยมีผู้ตักเตือนใดมาก่อนหน้าท่าน",
@@ -9068,7 +9068,7 @@
     "title_th": "ในวันฟื้นคืนชีพ",
     "title_ms": "Keadaan Orang Kafir pada Hari Kiamat",
     "theme_en": "On the Day of Judgement the unbelievers shall believe but that belief will be of no benefit to them",
-    "theme_th": "ในวันฟื้นคืนชีพ บรรดาผู้ปฏิเสธศรัทธาจะน้อมยอมจำนน แต่การศรัทธานั้นจะไม่เกิดประโยชน์ใดๆ แก่พวกเขาอีกต่อไป",
+    "theme_th": "ในวันฟื้นคืนชีพ บรรดาผู้ปฏิเสธศรัทธาจะน้อมยอมจำนน แต่การศรัทธานั้นจะไม่เกิดประโยชน์ใด ๆ แก่พวกเขาอีกต่อไป",
     "theme_ms": "Keadaan golongan kafir pada Hari Kiamat apabila mereka menyesal, namun iman pada ketika itu tidak lagi berguna bagi mereka."
   },
   {
@@ -9344,7 +9344,7 @@
     "title_th": "วันอวสานจะมาถึงอย่างแน่นอน",
     "title_ms": "Hari Kiamat pasti akan berlaku",
     "theme_en": "The Hour is surely going to come and the Day of Judgement shall be established to reward the believers and punish those who discredit Allah's revelations",
-    "theme_th": "วันอวสานจะมาถึงอย่างแน่นอน และวันกิยามะฮฺจะถูกสถาปนาขึ้นเพื่อตอบแทนบรรดาผู้ศรัทธาและลงโทษบรรดาผู้ปฏิเสธโองการต่างๆ ของอัลลอฮฺ",
+    "theme_th": "วันอวสานจะมาถึงอย่างแน่นอน และวันกิยามะฮฺจะถูกสถาปนาขึ้นเพื่อตอบแทนบรรดาผู้ศรัทธาและลงโทษบรรดาผู้ปฏิเสธโองการต่าง ๆ ของอัลลอฮฺ",
     "theme_ms": "Hari Kiamat pasti akan berlaku dan Hari Kebangkitan akan ditegakkan untuk membalas orang-orang yang beriman serta menyeksa golongan yang mengingkari ayat-ayat keterangan Allah."
   },
   {
@@ -9389,10 +9389,10 @@
     "ayah_to": 30,
     "total_ayahs": 9,
     "title_en": "No intercession before Allah can avail except by His permission",
-    "title_th": "ไม่มีการชะฟาอะฮฺ (การช่วยเหลือ) ใดๆ เกิดประโยชน์ ณ ที่อัลลอฮฺ เว้นแต่ผู้ที่พระองค์ทรงอนุญาต",
+    "title_th": "ไม่มีการชะฟาอะฮฺ (การช่วยเหลือ) ใด ๆ เกิดประโยชน์ ณ ที่อัลลอฮฺ เว้นแต่ผู้ที่พระองค์ทรงอนุญาต",
     "title_ms": "Tiada syafaat di sisi Allah kecuali dengan izin-Nya",
     "theme_en": "No intercession before Allah can avail any one except for   whom He permits it and Prophet Muhammad is sent for the entire mankind",
-    "theme_th": "การขอความช่วยเหลือใดๆ ต่อหน้าอัลลอฮฺจะไม่เกิดประโยชน์แก่ผู้ใดเว้นแต่ผู้ที่พระองค์ทรงอนุญาต และท่านนบีมุฮัมมัด (ซ.ล.) ถูกส่งมาเพื่อมนุษยชาติทั้งหมด",
+    "theme_th": "การขอความช่วยเหลือใด ๆ ต่อหน้าอัลลอฮฺจะไม่เกิดประโยชน์แก่ผู้ใดเว้นแต่ผู้ที่พระองค์ทรงอนุญาต และท่านนบีมุฮัมมัด (ซ.ล.) ถูกส่งมาเพื่อมนุษยชาติทั้งหมด",
     "theme_ms": "Syafaat di sisi Allah tidak berguna melainkan bagi sesiapa yang diizinkan-Nya, dan Nabi Muhammad s.a.w. diutuskan untuk seluruh umat manusia"
   },
   {
@@ -9452,7 +9452,7 @@
     "title_th": "ความโปรดปรานจากอัลลอฮฺและศัตรูที่แท้จริงของมนุษย์",
     "title_ms": "Tiada sesiapa yang dapat menahan atau memberi rahmat selain Allah",
     "theme_en": "None can withhold or award blessings besides Allah and Shaitan is your enemy, so take him as your enemy",
-    "theme_th": "ไม่มีผู้ใดสามารถยับยั้งหรือประทานความโปรดปรานใดๆ นอกจากอัลลอฮฺ และชัยฏอนคือศัตรูของพวกท่าน ดังนั้นจงถือว่ามันเป็นศัตรูเถิด",
+    "theme_th": "ไม่มีผู้ใดสามารถยับยั้งหรือประทานความโปรดปรานใด ๆ นอกจากอัลลอฮฺ และชัยฏอนคือศัตรูของพวกท่าน ดังนั้นจงถือว่ามันเป็นศัตรูเถิด",
     "theme_ms": "Tiada sesiapapun yang dapat menahan rahmat Allah atau mengurniakannya selain Dia, dan syaitan adalah musuh ketat, maka jadikanlah ia musuh"
   },
   {
@@ -9488,7 +9488,7 @@
     "title_th": "อัลลอฮฺทรงสร้างสายน้ำและสรรพสิ่ง",
     "title_ms": "Allah telah menciptakan air",
     "theme_en": "Allah has created water, day, night, sun and moon for man's benefit and Deities besides Allah can neither hear, nor response nor yet own even a thread of a date-stone",
-    "theme_th": "อัลลอฮฺทรงสร้างน้ำ กลางวัน กลางคืน ดวงอาทิตย์ และดวงจันทร์เพื่อประโยชน์สุขของมนุษย์ และพระเจ้าอื่นๆ นอกจากอัลลอฮฺไม่สามารถได้ยิน ตอบรับ หรือแม้แต่ครอบครองเยื่อหุ้มเมล็ดอินทผลัมได้เลย",
+    "theme_th": "อัลลอฮฺทรงสร้างน้ำ กลางวัน กลางคืน ดวงอาทิตย์ และดวงจันทร์เพื่อประโยชน์สุขของมนุษย์ และพระเจ้าอื่น ๆ นอกจากอัลลอฮฺไม่สามารถได้ยิน ตอบรับ หรือแม้แต่ครอบครองเยื่อหุ้มเมล็ดอินทผลัมได้เลย",
     "theme_ms": "Allah telah menciptakan air, siang, malam, matahari, dan bulan demi kemaslahatan manusia, manakala sembahan-sembahan selain Allah tidak dapat mendengar, menyahut, mahupun memiliki walaupun sekeping kulit biji kurma."
   },
   {
@@ -9593,10 +9593,10 @@
     "ayah_to": 36,
     "total_ayahs": 4,
     "title_en": "Allah has created all things in pairs",
-    "title_th": "สัญญาณแห่งการทรงสร้างสรรพสิ่งเป็นคู่ๆ",
+    "title_th": "สัญญาณแห่งการทรงสร้างสรรพสิ่งเป็นคู่ ๆ",
     "title_ms": "Bukti kekuasaan Allah menciptakan pelbagai kejadian berpasangan",
     "theme_en": "Allah has created all things in pair",
-    "theme_th": "และสัญญาณอันชัดเจนคือแผ่นดินที่ตายแล้วที่เราทำให้มันมีชีวิต และอัลลอฮฺทรงสร้างทุกสิ่งเป็นคู่ๆ",
+    "theme_th": "และสัญญาณอันชัดเจนคือแผ่นดินที่ตายแล้วที่เราทำให้มันมีชีวิต และอัลลอฮฺทรงสร้างทุกสิ่งเป็นคู่ ๆ",
     "theme_ms": "Tanda kekuasaan Allah menghidupkan bumi yang mati dan Maha Suci Dia yang menciptakan segala sesuatu berpasang-pasangan"
   },
   {
@@ -9992,7 +9992,7 @@
     "title_th": "อัลกุรอานมีความสอดคล้องกลมกลืน",
     "title_ms": "Keselarasan dan Kesinambungan Ayat-ayat Al-Quran",
     "theme_en": "AL-Quran is consistent in its verses yet repeats its teachings in different ways and Allah has cited every kind of parable in AL-Quran so that people may learn a lesson",
-    "theme_th": "โองการต่างๆ ของอัลกุรอานมีความสอดคล้องกลมกลืนกันและกล่าวทวนซ้ำคำสอนในหลากหลายรูปแบบ และอัลลอฮฺทรงยกอุทาหรณ์ทุกรูปแบบไว้ในอัลกุรอาน เพื่อว่าผู้คนจะได้ตระหนักและเรียนรู้บทเรียน",
+    "theme_th": "โองการต่าง ๆ ของอัลกุรอานมีความสอดคล้องกลมกลืนกันและกล่าวทวนซ้ำคำสอนในหลากหลายรูปแบบ และอัลลอฮฺทรงยกอุทาหรณ์ทุกรูปแบบไว้ในอัลกุรอาน เพื่อว่าผู้คนจะได้ตระหนักและเรียนรู้บทเรียน",
     "theme_ms": "Al-Quran mempunyai ayat-ayat yang selaras dan saling menguatkan, namun mengulangi ajaran-ajarannya dalam pelbagai cara, serta Allah mengemukakan pelbagai bentuk perumpamaan di dalam Al-Quran agar manusia mengambil iktibar."
   },
   {
@@ -10172,7 +10172,7 @@
     "title_th": "สิทธิ์ในการได้รับการเคารพสักการะเป็นของอัลลอฮฺผู้ทรงสร้าง",
     "title_ms": "Hanya Allah yang Berhak Disembah",
     "theme_en": "No one has the right to be worshipped except Allah, the Creator and the Rabb of the worlds",
-    "theme_th": "ไม่มีผู้ใดมีสิทธิ์ได้รับการเคารพสักการะใดๆ นอกจากอัลลอฮฺ ผู้ทรงสร้างและพระผู้อภิบาลแห่งสากลโลก",
+    "theme_th": "ไม่มีผู้ใดมีสิทธิ์ได้รับการเคารพสักการะใด ๆ นอกจากอัลลอฮฺ ผู้ทรงสร้างและพระผู้อภิบาลแห่งสากลโลก",
     "theme_ms": "Tiada Tuhan yang berhak disembah melainkan Allah, Pencipta sekalian alam dan Tuhan Pemelihara semesta."
   },
   {
@@ -10196,7 +10196,7 @@
     "title_th": "ปศุสัตว์คือสัญญาณเตือนสติ",
     "title_ms": "Binatang Ternak sebagai Tanda Kekuasaan Allah",
     "theme_en": "Cattle are the signs of Allah for the people of understanding and Belief after seeing the scourge of Allah is of no avail to the disbelievers",
-    "theme_th": "ปศุสัตว์คือสัญญาณอันบ่งบอกถึงพระอานุภาพของอัลลอฮฺสำหรับผู้มีปัญญา และการศรัทธาหลังจากที่ได้เห็นการลงทัณฑ์ของอัลลอฮฺย่อมไม่อาจอำนวยประโยชน์ใดๆ แก่บรรดาผู้ปฏิเสธศรัทธา",
+    "theme_th": "ปศุสัตว์คือสัญญาณอันบ่งบอกถึงพระอานุภาพของอัลลอฮฺสำหรับผู้มีปัญญา และการศรัทธาหลังจากที่ได้เห็นการลงทัณฑ์ของอัลลอฮฺย่อมไม่อาจอำนวยประโยชน์ใด ๆ แก่บรรดาผู้ปฏิเสธศรัทธา",
     "theme_ms": "Binatang ternak adalah tanda-tanda kekuasaan Allah bagi kaum yang berakal, dan iman seseorang setelah melihat azab Allah tidak berguna lagi kepada orang-orang kafir."
   },
   {
@@ -10328,7 +10328,7 @@
     "title_th": "ศาสนาอิสลามคือดีนอันเป็นหนึ่งเดียว",
     "title_ms": "Islam Adalah Cara Hidup (Deen) yang Sama",
     "theme_en": "Islam is the same Deen (way of life) which was enjoined on Nuh, Ibrahim, Musa (Moses) and Isa (Jesus) They were all ordered to establish Deen-al-Islam and do not create division (sects) in it",
-    "theme_th": "อิสลามคือดีนหรือวิถีชีวิตอันเป็นหนึ่งเดียว ซึ่งได้ทรงบัญชาไว้แก่นบีนูฮฺ, นบีอิบรอฮีม, นบีมูซา และนบีอีซา โดยทั้งหมดถูกบัญชาให้ดำรงไว้ซึ่งดีนอิสลามและอย่าแตกแยกเป็นนิกายต่างๆ ในศาสนา",
+    "theme_th": "อิสลามคือดีนหรือวิถีชีวิตอันเป็นหนึ่งเดียว ซึ่งได้ทรงบัญชาไว้แก่นบีนูฮฺ, นบีอิบรอฮีม, นบีมูซา และนบีอีซา โดยทั้งหมดถูกบัญชาให้ดำรงไว้ซึ่งดีนอิสลามและอย่าแตกแยกเป็นนิกายต่าง ๆ ในศาสนา",
     "theme_ms": "Islam adalah satu cara hidup (Deen) yang sama yang telah diwasiatkan kepada Nabi Nuh, Nabi Ibrahim, Nabi Musa, dan Nabi Isa. Kesemua mereka diarahkan supaya menegakkan agama Islam dan janganlah berpecah-belah padanya."
   },
   {
@@ -11060,7 +11060,7 @@
     "title_th": "อัลลาต อัลอุซซา และมะนาต เทพเจ้าจอมปลอม",
     "title_ms": "Penolakan Sembahan Berhala Lat, Uzza dan Manat",
     "theme_en": "Lat, Uzza and Manat (goddesses of Arabs) are nothing but names invented by pagan Arabs",
-    "theme_th": "อัลลาต อัลอุซซา และมะนาต (บรรดาเทพีของชาวอาหรับยุคญาฮิลียะฮฺ) เป็นเพียงชื่อที่พวกเขาและบรรพบุรุษตั้งขึ้นเองโดยไม่มีหลักฐานใดๆ",
+    "theme_th": "อัลลาต อัลอุซซา และมะนาต (บรรดาเทพีของชาวอาหรับยุคญาฮิลียะฮฺ) เป็นเพียงชื่อที่พวกเขาและบรรพบุรุษตั้งขึ้นเองโดยไม่มีหลักฐานใด ๆ",
     "theme_ms": "Berhala al-Lat, al-Uzza, dan Manat hanyalah nama-nama ciptaan kosong kaum musyrikin Arab"
   },
   {
@@ -11072,7 +11072,7 @@
     "title_th": "บรรดามลาอิกะฮฺไม่มีส่วนร่วมในความเป็นพระเจ้า",
     "title_ms": "Malaikat Tiada Bahagian dalam Ketuhanan",
     "theme_en": "Angels have no share in divinity, nor they can intercede without permission and  Do not claim piety for yourselves, Allah knows who is Godfearing and pious",
-    "theme_th": "บรรดามลาอิกะฮฺไม่มีส่วนร่วมในความเป็นพระเจ้า และการสงเคราะห์ (ชะฟาอะฮฺ) ของพวกเขาจะไม่อำนวยประโยชน์ใดๆ เว้นแต่หลังจากอัลลอฮฺทรงอนุมัติ และพวกเจ้าจงอย่าอ้างความบริสุทธิ์ให้แก่ตัวของพวกเจ้าเอง อัลลอฮฺทรงรู้ดียิ่งว่าผู้ใดมีความยำเกรงและมีความดีงาม",
+    "theme_th": "บรรดามลาอิกะฮฺไม่มีส่วนร่วมในความเป็นพระเจ้า และการสงเคราะห์ (ชะฟาอะฮฺ) ของพวกเขาจะไม่อำนวยประโยชน์ใด ๆ เว้นแต่หลังจากอัลลอฮฺทรงอนุมัติ และพวกเจ้าจงอย่าอ้างความบริสุทธิ์ให้แก่ตัวของพวกเจ้าเอง อัลลอฮฺทรงรู้ดียิ่งว่าผู้ใดมีความยำเกรงและมีความดีงาม",
     "theme_ms": "Malaikat tidak mempunyai sebarang bahagian dalam ketuhanan, dan mereka juga tidak dapat memberi syafaat melainkan dengan izin Allah. Serta larangan mendakwa diri sendiri suci; Allah Maha Mengetahui sesiapa yang bertaqwa dan beramal soleh."
   },
   {
@@ -11192,7 +11192,7 @@
     "title_th": "การสร้างสรรค์ทุกสิ่งตามกำหนดสัดส่วน",
     "title_ms": "Penciptaan segala sesuatu menurut kadar ketetapan",
     "theme_en": "Indeed, Allah has created all things with a precise predestined measure (Qadar).",
-    "theme_th": "แท้จริงทุกๆ สิ่งอัลลอฮฺทรงสร้างมันขึ้นมาตามการกำหนดสัดส่วนที่แน่นอน (เกาะดัร)",
+    "theme_th": "แท้จริงทุก ๆ สิ่งอัลลอฮฺทรงสร้างมันขึ้นมาตามการกำหนดสัดส่วนที่แน่นอน (เกาะดัร)",
     "theme_ms": "Sesungguhnya segala sesuatu telah diciptakan oleh Allah menurut kadar ketetapan yang pasti (qadar)."
   },
   {
@@ -11300,7 +11300,7 @@
     "title_th": "สรรพสิ่งย่อมพินาศสูญสลาย",
     "title_ms": "Segala yang ada akan binasa",
     "theme_en": "All that exists will perish except the Face of Allah, Who attends to the affairs of His creation at all times",
-    "theme_th": "สรรพสิ่งทั้งปวงย่อมพินาศสูญสลาย เว้นแต่พระพักตร์ของอัลลอฮฺ ผู้ทรงบริหารจัดการกิจการทั้งหลายในทุกๆ ช่วงเวลา",
+    "theme_th": "สรรพสิ่งทั้งปวงย่อมพินาศสูญสลาย เว้นแต่พระพักตร์ของอัลลอฮฺ ผู้ทรงบริหารจัดการกิจการทั้งหลายในทุก ๆ ช่วงเวลา",
     "theme_ms": "Segala yang ada di muka bumi ini akan binasa melainkan Zat Allah, yang sentiasa menguruskan urusan makhluk-Nya pada setiap masa."
   },
   {
@@ -11324,7 +11324,7 @@
     "title_th": "การตอบแทนแก่บรรดาผู้ยำเกรง",
     "title_ms": "Ganjaran bagi orang-orang yang bertakwa",
     "theme_en": "Righteous will be rewarded in paradise with lush gardens, springs, fruits, bashful virgins and much more",
-    "theme_th": "บรรดาผู้ยำเกรงจะได้รับผลตอบแทนในสวนสวรรค์อันรื่นรมย์ พร้อมด้วยพฤกษาชาติอันเขียวชอุ่ม ตาน้ำพุ ผลไม้ นารีสวรรค์ผู้สงวนตัว และความโปรดปรานอื่นๆ อีกมากมาย",
+    "theme_th": "บรรดาผู้ยำเกรงจะได้รับผลตอบแทนในสวนสวรรค์อันรื่นรมย์ พร้อมด้วยพฤกษาชาติอันเขียวชอุ่ม ตาน้ำพุ ผลไม้ นารีสวรรค์ผู้สงวนตัว และความโปรดปรานอื่น ๆ อีกมากมาย",
     "theme_ms": "Orang-orang yang bertakwa akan dikurniakan ganjaran di dalam syurga yang penuh dengan taman-taman, mata air, buah-buahan, bidadari yang menjaga pandangan dan pelbagai nikmat yang lain."
   },
   {
@@ -11993,10 +11993,10 @@
     "ayah_to": 18,
     "total_ayahs": 8,
     "title_en": "No affliction can ever befall except by the leave of Allah",
-    "title_th": "ไม่มีเคราะห์กรรมใดๆ จะประสบเว้นแต่ด้วยการอนุมัติของอัลลอฮฺ",
+    "title_th": "ไม่มีเคราะห์กรรมใด ๆ จะประสบเว้นแต่ด้วยการอนุมัติของอัลลอฮฺ",
     "title_ms": "Segala Musibah Berlaku dengan Izin Allah",
     "theme_en": "No affliction can ever befall except by the leave of Allah and Among your wives and children there are some who are your enemies, be aware of them",
-    "theme_th": "ไม่มีเคราะห์กรรมใดๆ จะประสบได้เว้นแต่ด้วยการอนุมัติของอัลลอฮฺ และในบรรดาภรรยาและลูกๆ ของพวกท่านนั้นมีบางคนที่เป็นศัตรูของพวกท่าน ดังนั้นพึงระวังพวกเขาเถิด",
+    "theme_th": "ไม่มีเคราะห์กรรมใด ๆ จะประสบได้เว้นแต่ด้วยการอนุมัติของอัลลอฮฺ และในบรรดาภรรยาและลูก ๆ ของพวกท่านนั้นมีบางคนที่เป็นศัตรูของพวกท่าน ดังนั้นพึงระวังพวกเขาเถิด",
     "theme_ms": "Tidak ada sebarang musibah yang menimpa melainkan dengan izin Allah, dan sesungguhnya di antara isteri-isteri dan anak-anak kamu ada yang menjadi musuh bagi kamu, maka berhati-hatilah terhadap mereka."
   },
   {
@@ -12377,7 +12377,7 @@
     "ayah_to": 28,
     "total_ayahs": 28,
     "title_en": "Allah swears by various creations",
-    "title_th": "อัลลอฮฺทรงสาบานด้วยสิ่งต่างๆ",
+    "title_th": "อัลลอฮฺทรงสาบานด้วยสิ่งต่าง ๆ",
     "title_ms": "Sumpah Allah Atas Nama Pelbagai Kejadian",
     "theme_en": "Allah swears in the name of life giving winds, rain and angels that the day of judgement will be established and Woe on that day to the disbelievers!",
     "theme_th": "อัลลอฮฺทรงสาบานด้วยลมที่พัดพาชีวิต สายฝน และเหล่ามลาอิกะฮฺว่าวันกิยามะฮฺจะเกิดขึ้นอย่างแน่นอน และความวิบัติในวันนั้นจงมีแด่บรรดาผู้ปฏิเสธศรัทธา",
@@ -12680,7 +12680,7 @@
     "title_th": "บทเรียนเตือนใจผ่านชนรุ่นก่อน",
     "title_ms": "Pengajaran Melalui Kisah Umat Terdahulu",
     "theme_en": "Admonition for social welfare through the examples of prior nations",
-    "theme_th": "การตักเตือนเรื่องคุณธรรมทางสังคมผ่านเรื่องราวตัวอย่างของประชาชาติต่างๆ ในอดีต",
+    "theme_th": "การตักเตือนเรื่องคุณธรรมทางสังคมผ่านเรื่องราวตัวอย่างของประชาชาติต่าง ๆ ในอดีต",
     "theme_ms": "Nasihat dan pengajaran melalui kisah-kisah kebinasaan umat-umat terdahulu yang mengingkari perintah Allah"
   },
   {
@@ -12824,7 +12824,7 @@
     "title_th": "ชาวคัมภีร์มิได้แตกแยกกันจนกระทั่งมีหลักฐานอันชัดแจ้งมายังพวกเขา",
     "title_ms": "Ahli Kitab Berpecah Belah",
     "theme_en": "People of the Book did not get divided into sets until after receiving the guidance and People of the Book were also commanded to establish Salah and pay Zakah",
-    "theme_th": "บรรดาชาวคัมภีร์มิได้แตกแยกออกเป็นนิกายต่างๆ จนกระทั่งหลังจากที่พวกเขาได้รับทางนำแล้ว และพวกเขาก็ถูกบัญชาให้ดำรงไว้ซึ่งการละหมาดและจ่ายซะกาต",
+    "theme_th": "บรรดาชาวคัมภีร์มิได้แตกแยกออกเป็นนิกายต่าง ๆ จนกระทั่งหลังจากที่พวกเขาได้รับทางนำแล้ว และพวกเขาก็ถูกบัญชาให้ดำรงไว้ซึ่งการละหมาดและจ่ายซะกาต",
     "theme_ms": "Ahli Kitab tidak berpecah belah melainkan setelah datang kepada mereka petunjuk, dan Ahli Kitab juga diperintahkan supaya mendirikan solat serta menunaikan zakat."
   },
   {
