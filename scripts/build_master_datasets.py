@@ -18,8 +18,10 @@ Usage:
 """
 
 import os
+import re
 import sys
 import csv
+import html
 import json
 import sqlite3
 from collections import defaultdict
@@ -47,11 +49,13 @@ SRC_TAFSIR = os.path.join(GITS_ROOT, "thai-quran-app", "assets", "tafsir_thai_mo
 SRC_THEMES = os.path.join(GITS_ROOT, "thai-quran-web", "src", "data", "qul_ayah_themes.json")
 SRC_TOPICS = os.path.join(GITS_ROOT, "thai-quran-web", "src", "data", "topics.json")
 SRC_TRANSPARENCY = os.path.join(GITS_ROOT, "thai-quran-web", "src", "data", "transparency_errata_catalog.json")
+SRC_TAFSIR_TAZKIRUL = os.path.join(GITS_ROOT, "quran-foundation-tafsirs-en", "deliverables", "tafsir_tazkirul_817_th.json")
 
 def verify_source_files():
     sources = [
         SRC_DB, SRC_WBW_MASTER, SRC_ANNOTATED, SRC_FOOTNOTES,
-        SRC_TAFSIR, SRC_THEMES, SRC_TOPICS, SRC_TRANSPARENCY
+        SRC_TAFSIR, SRC_THEMES, SRC_TOPICS, SRC_TRANSPARENCY,
+        SRC_TAFSIR_TAZKIRUL,
     ]
     for src in sources:
         if not os.path.exists(src):
@@ -123,9 +127,27 @@ def load_sources():
         transparency_raw = json.load(f)
     print(f"  Loaded {len(transparency_raw):,} academic transparency errata records.")
 
-    return surah_rows, verse_db_rows, word_meta_map, annotated_map, footnotes_raw, wbw_raw, tafsir_map, themes_raw, topics_raw, transparency_raw
+    # 8. Tafsir Tazkirul Quran (817) Thai
+    with open(SRC_TAFSIR_TAZKIRUL, "r", encoding="utf-8") as f:
+        tazkirul_raw = json.load(f)
+    print(f"  Loaded {len(tazkirul_raw.get('passages', [])):,} Tazkirul Quran passages ({len(tazkirul_raw.get('ayah_to_passage', {})):,} mapped ayahs).")
 
-def compile_master_datasets(surah_rows, verse_db_rows, word_meta_map, annotated_map, footnotes_raw, wbw_raw, tafsir_map, themes_raw, topics_raw, transparency_raw):
+    return surah_rows, verse_db_rows, word_meta_map, annotated_map, footnotes_raw, wbw_raw, tafsir_map, themes_raw, topics_raw, transparency_raw, tazkirul_raw
+
+def extract_paragraphs_from_html(text_html: str) -> list[str]:
+    """Extract clean plain-text paragraphs from normalized tafsir HTML blocks."""
+    raw_paras = re.findall(r"<p>(.*?)</p>", text_html, flags=re.DOTALL | re.IGNORECASE)
+    if not raw_paras:
+        raw_paras = [part for part in text_html.split("\n\n") if part.strip()]
+    cleaned: list[str] = []
+    for raw_p in raw_paras:
+        no_tags = re.sub(r"<[^>]+>", "", raw_p)
+        text = html.unescape(no_tags).strip()
+        if text:
+            cleaned.append(text)
+    return cleaned
+
+def compile_master_datasets(surah_rows, verse_db_rows, word_meta_map, annotated_map, footnotes_raw, wbw_raw, tafsir_map, themes_raw, topics_raw, transparency_raw, tazkirul_raw):
     print("\n--- Compiling Normalized Datasets ---")
 
     # 1. Surahs List
@@ -238,10 +260,69 @@ def compile_master_datasets(surah_rows, verse_db_rows, word_meta_map, annotated_
             "missing_from_printed_copy": 1 if item.get("missingFromPrintedCopy") else 0
         })
 
-    print(f"✓ Compiled {len(surahs)} surahs, {len(verses):,} verses, {len(footnotes):,} footnotes, {len(words):,} words, and {len(transparency):,} transparency records.")
-    return surahs, verses, footnotes, words, tafsir_list, themes_raw, topics_raw, transparency
+    # 6. Tafsir Tazkirul Quran (817) Passages & Ayah Mappings
+    tazkirul_passages = []
+    for p in tazkirul_raw.get("passages", []):
+        pid = int(p["passage_index"]) + 1
+        verses_list = p.get("verses", [])
+        if verses_list:
+            s_id, a_from = map(int, verses_list[0].split(":"))
+            _, a_to = map(int, verses_list[-1].split(":"))
+        else:
+            s_id, a_from, a_to = 0, 0, 0
+        text_html = p.get("text_html", "")
+        paragraphs = extract_paragraphs_from_html(text_html)
+        text_plain = "\n\n".join(paragraphs)
+        has_note = 1 if "[หมายเหตุ:" in text_plain else 0
+        tazkirul_passages.append({
+            "id": pid,
+            "verse_range": p.get("verse_range", ""),
+            "surah_id": s_id,
+            "ayah_from": a_from,
+            "ayah_to": a_to,
+            "verses": verses_list,
+            "paragraphs": paragraphs,
+            "text_plain": text_plain,
+            "text_html": text_html,
+            "has_editorial_note": has_note,
+        })
 
-def export_json_files(surahs, verses, footnotes, words, tafsir_list, themes, topics, transparency):
+    tazkirul_ayahs = []
+    for vk, idx in tazkirul_raw.get("ayah_to_passage", {}).items():
+        s_id, v_id = map(int, vk.split(":"))
+        tazkirul_ayahs.append({
+            "verse_key": vk,
+            "surah_id": s_id,
+            "verse_id": v_id,
+            "passage_id": int(idx) + 1,
+        })
+
+    tazkirul_bundle = {
+        "tafsir_id": tazkirul_raw.get("tafsir_id", 817),
+        "name_en": tazkirul_raw.get("name_en", "Tazkirul Quran"),
+        "name_th": tazkirul_raw.get("name_th", "ตัฟซีร ตัซกีรุลกุรอาน (เมาลานา วะฮีดุดดีน ข่าน)"),
+        "language": "th",
+        "stats": tazkirul_raw.get("stats", {}),
+        "passages": [
+            {
+                "id": tp["id"],
+                "verse_range": tp["verse_range"],
+                "surah_id": tp["surah_id"],
+                "ayah_from": tp["ayah_from"],
+                "ayah_to": tp["ayah_to"],
+                "verses": tp["verses"],
+                "paragraphs": tp["paragraphs"],
+                "has_editorial_note": bool(tp["has_editorial_note"]),
+            }
+            for tp in tazkirul_passages
+        ],
+        "ayah_to_passage": {row["verse_key"]: row["passage_id"] for row in tazkirul_ayahs},
+    }
+
+    print(f"✓ Compiled {len(surahs)} surahs, {len(verses):,} verses, {len(footnotes):,} footnotes, {len(words):,} words, {len(transparency):,} transparency records, and {len(tazkirul_passages):,} Tazkirul passages.")
+    return surahs, verses, footnotes, words, tafsir_list, themes_raw, topics_raw, transparency, tazkirul_passages, tazkirul_ayahs, tazkirul_bundle
+
+def export_json_files(surahs, verses, footnotes, words, tafsir_list, themes, topics, transparency, tazkirul_bundle):
     print("\n--- Exporting JSON Datasets ---")
     os.makedirs(JSON_OUT_DIR, exist_ok=True)
 
@@ -251,6 +332,7 @@ def export_json_files(surahs, verses, footnotes, words, tafsir_list, themes, top
         "quran_footnotes.json": footnotes,
         "quran_wbw_th_en.json": words,
         "quran_tafsir_mokhtasar.json": tafsir_list,
+        "quran_tafsir_tazkirul_th.json": tazkirul_bundle,
         "quran_themes.json": themes,
         "quran_topics.json": topics,
         "quran_transparency_catalog.json": transparency
@@ -263,7 +345,7 @@ def export_json_files(surahs, verses, footnotes, words, tafsir_list, themes, top
         size_mb = os.path.getsize(out_path) / (1024 * 1024)
         print(f"  -> Exported {fname:32s} ({size_mb:5.2f} MB)")
 
-def export_csv_files(surahs, verses, footnotes, transparency):
+def export_csv_files(surahs, verses, footnotes, transparency, tazkirul_passages):
     print("\n--- Exporting CSV Datasets (Excel & Data Science Ready) ---")
     os.makedirs(CSV_OUT_DIR, exist_ok=True)
 
@@ -301,7 +383,29 @@ def export_csv_files(surahs, verses, footnotes, transparency):
     size_mb = os.path.getsize(verses_csv) / (1024 * 1024)
     print(f"  -> Exported quran_thai_translation.csv      ({size_mb:5.2f} MB)")
 
-def build_sqlite_database(surahs, verses, footnotes, words, tafsir_list, themes, topics, transparency):
+    # 4. Tazkirul Quran (817) CSV
+    tazkirul_csv = os.path.join(CSV_OUT_DIR, "quran_tafsir_tazkirul_th.csv")
+    with open(tazkirul_csv, "w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=[
+            "id", "verse_range", "surah_id", "ayah_from", "ayah_to",
+            "verses_csv", "has_editorial_note", "text_plain"
+        ])
+        writer.writeheader()
+        for tp in tazkirul_passages:
+            writer.writerow({
+                "id": tp["id"],
+                "verse_range": tp["verse_range"],
+                "surah_id": tp["surah_id"],
+                "ayah_from": tp["ayah_from"],
+                "ayah_to": tp["ayah_to"],
+                "verses_csv": ",".join(tp["verses"]),
+                "has_editorial_note": tp["has_editorial_note"],
+                "text_plain": tp["text_plain"],
+            })
+    size_mb = os.path.getsize(tazkirul_csv) / (1024 * 1024)
+    print(f"  -> Exported quran_tafsir_tazkirul_th.csv    ({size_mb:5.2f} MB)")
+
+def build_sqlite_database(surahs, verses, footnotes, words, tafsir_list, themes, topics, transparency, tazkirul_passages, tazkirul_ayahs):
     print("\n--- Building Master SQLite Database ---")
     os.makedirs(SQLITE_OUT_DIR, exist_ok=True)
     if os.path.exists(MASTER_DB_PATH):
@@ -331,6 +435,8 @@ def build_sqlite_database(surahs, verses, footnotes, words, tafsir_list, themes,
         ("total_words", str(len(words))),
         ("total_footnotes", str(len(footnotes))),
         ("total_tafsir", str(len(tafsir_list))),
+        ("total_tafsir_tazkirul_passages", str(len(tazkirul_passages))),
+        ("total_tafsir_tazkirul_ayahs", str(len(tazkirul_ayahs))),
         ("total_themes", str(len(themes))),
         ("total_transparency_records", str(len(transparency)))
     ]
@@ -533,6 +639,45 @@ def build_sqlite_database(surahs, verses, footnotes, words, tafsir_list, themes,
         )
     """, transparency)
 
+    # 9b. Tazkirul Quran (817) Range-Based Tafsir Tables
+    c.execute("""
+        CREATE TABLE tafsir_tazkirul_passages (
+            id INTEGER PRIMARY KEY,
+            verse_range TEXT NOT NULL,
+            surah_id INTEGER NOT NULL,
+            ayah_from INTEGER NOT NULL,
+            ayah_to INTEGER NOT NULL,
+            verses_json TEXT NOT NULL,
+            text_plain TEXT NOT NULL,
+            text_html TEXT NOT NULL,
+            has_editorial_note INTEGER DEFAULT 0
+        )
+    """)
+    c.executemany("""
+        INSERT INTO tafsir_tazkirul_passages VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+    """, [
+        (
+            tp["id"], tp["verse_range"], tp["surah_id"], tp["ayah_from"], tp["ayah_to"],
+            json.dumps(tp["verses"], ensure_ascii=False), tp["text_plain"],
+            tp["text_html"], tp["has_editorial_note"],
+        )
+        for tp in tazkirul_passages
+    ])
+
+    c.execute("""
+        CREATE TABLE tafsir_tazkirul_ayahs (
+            verse_key TEXT PRIMARY KEY,
+            surah_id INTEGER NOT NULL,
+            verse_id INTEGER NOT NULL,
+            passage_id INTEGER NOT NULL,
+            FOREIGN KEY (verse_key) REFERENCES verses(verse_key),
+            FOREIGN KEY (passage_id) REFERENCES tafsir_tazkirul_passages(id)
+        )
+    """)
+    c.executemany("""
+        INSERT INTO tafsir_tazkirul_ayahs VALUES (:verse_key, :surah_id, :verse_id, :passage_id)
+    """, tazkirul_ayahs)
+
     # 10. Create Performance Indexes
     print("  Creating relational indexes...")
     c.execute("CREATE INDEX idx_verses_surah_ayah ON verses(surah_id, verse_id)")
@@ -547,6 +692,8 @@ def build_sqlite_database(surahs, verses, footnotes, words, tafsir_list, themes,
     c.execute("CREATE INDEX idx_topic_verses_vk ON topic_verses(verse_key)")
     c.execute("CREATE INDEX idx_transparency_vk ON transparency_catalog(verse_key)")
     c.execute("CREATE INDEX idx_transparency_type ON transparency_catalog(errata_type)")
+    c.execute("CREATE INDEX idx_tazkirul_passages_surah ON tafsir_tazkirul_passages(surah_id)")
+    c.execute("CREATE INDEX idx_tazkirul_ayahs_surah ON tafsir_tazkirul_ayahs(surah_id, verse_id)")
 
     conn.commit()
     c.execute("VACUUM")
@@ -563,9 +710,14 @@ def main():
     verify_source_files()
     sources = load_sources()
     datasets = compile_master_datasets(*sources)
-    export_json_files(*datasets)
-    export_csv_files(datasets[0], datasets[1], datasets[2], datasets[7])
-    build_sqlite_database(*datasets)
+    (
+        surahs, verses, footnotes, words, tafsir_list,
+        themes_raw, topics_raw, transparency,
+        tazkirul_passages, tazkirul_ayahs, tazkirul_bundle,
+    ) = datasets
+    export_json_files(surahs, verses, footnotes, words, tafsir_list, themes_raw, topics_raw, transparency, tazkirul_bundle)
+    export_csv_files(surahs, verses, footnotes, transparency, tazkirul_passages)
+    build_sqlite_database(surahs, verses, footnotes, words, tafsir_list, themes_raw, topics_raw, transparency, tazkirul_passages, tazkirul_ayahs)
 
     print("\n" + "=" * 80)
     print("MASTER DATASETS BUILD COMPLETE & READY FOR PRODUCTION!")
