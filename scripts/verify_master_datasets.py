@@ -32,7 +32,7 @@ EXPECTED_COUNTS = {
     "words": 83665,
     "tafsir": 6236,
     "tafsir_tazkirul_passages": 1952,
-    "tafsir_tazkirul_ayahs": 6146,
+    "tafsir_tazkirul_ayahs": 6162,
     "themes": 1085,
     "topic_categories": 5,
     "topics": 30,
@@ -143,8 +143,8 @@ def verify_json():
         if fname == "quran_tafsir_tazkirul_th.json":
             p_len = len(data.get("passages", []))
             m_len = len(data.get("ayah_to_passage", {}))
-            ok = (p_len == 1952 and m_len == 6146)
-            status = "✓ OK" if ok else f"✗ MISMATCH (expected 1952/6146, got {p_len}/{m_len})"
+            ok = (p_len == 1952 and m_len == 6162)
+            status = "✓ OK" if ok else f"✗ MISMATCH (expected 1952/6162, got {p_len}/{m_len})"
             print(f"  {fname:32s}: {p_len:,} passages, {m_len:,} ayahs ({size_mb:5.2f} MB)  [{status}]")
             if not ok:
                 all_ok = False

@@ -237,7 +237,7 @@ The definitive, transparent scholarly audit log backing the `/transparency` view
 - `source` (TEXT NOT NULL): Audit layer or verification pass.
 - `missing_from_printed_copy` (INTEGER): `1` if the omission was present in the Arabic Uthmani text but absent from the printed 1990 Thai edition; otherwise `0`.
 
-### 2.10 Tables: `tafsir_tazkirul_passages` (1,952 rows) & `tafsir_tazkirul_ayahs` (6,146 rows)
+### 2.10 Tables: `tafsir_tazkirul_passages` (1,952 rows) & `tafsir_tazkirul_ayahs` (6,162 rows)
 Thai translation of *Tazkirul Quran* (Quran Foundation ID `817`, Maulana Wahiduddin Khan), structured as range-grouped spiritual/tadabbur commentary passages with non-invasive `[หมายเหตุ: ...]` editorial clarifications preserved intact.
 - `tafsir_tazkirul_passages`: `id`, `verse_range`, `surah_id`, `ayah_from`, `ayah_to`, `verses_json`, `text_plain`, `text_html`, `has_editorial_note`.
 - `tafsir_tazkirul_ayahs`: Junction index mapping each covered `verse_key` (`FK -> verses.verse_key`) to its `passage_id` (`FK -> tafsir_tazkirul_passages.id`).
@@ -256,7 +256,7 @@ Each JSON file is formatted with UTF-8 encoding and 2-space indentation:
 6. `json/quran_themes.json` (1,085 items): Thematic passage breakdowns.
 7. `json/quran_topics.json`: Categories, topics, and verse mappings object.
 8. `json/quran_transparency_catalog.json` (1,654 items): The complete academic audit and revision catalog.
-9. `json/quran_tafsir_tazkirul_th.json` (1,952 passages / 6,146 mapped ayahs): Range-based Thai Tazkirul Quran commentary (`817`).
+9. `json/quran_tafsir_tazkirul_th.json` (1,952 passages / 6,162 mapped ayahs): Range-based Thai Tazkirul Quran commentary (`817`).
 
 ---
 
