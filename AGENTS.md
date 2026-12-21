@@ -9,7 +9,8 @@
 > 4. **Ayah Themes & Topics** (`qul_ayah_themes.json`, `topics.json`, `reconciled_thai_quran_themes.json`)
 > 5. **Tafsir Al-Mukhtasar** (`tafsirThaiMokhtasar.ts`, `tafsir_thai_mokhtasar.json`)
 > 6. **Tafsir Tazkirul Quran (`817`)** (`tafsir_tazkirul_817_th.json`, `quran_tafsir_tazkirul_th.json`, `public/data/tafsir/tazkirul/*.json`)
-> 7. **Academic Transparency & Errata Catalog** (`transparency_errata_catalog.json`, CSV, Markdown reports)
+> 7. **Tafsir Ibn Kathir (Abridged / ฉบับย่อ, `169`)** (`tafsir_ibn_kathir_169_th.json`, `quran_tafsir_ibn_kathir_th.json`, `csv/quran_tafsir_ibn_kathir_th.csv`)
+> 8. **Academic Transparency & Errata Catalog** (`transparency_errata_catalog.json`, CSV, Markdown reports)
 >
 > ### **MANDATORY MULTI-REPO SYNC PROTOCOL:**
 > 1. **Synchronize All Consuming Folders:** Update the modified data synchronously across all dependent repositories:

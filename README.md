@@ -87,16 +87,20 @@ thai-quran-master-data/
 │   ├── quran_thai_translation.json         # ตัวบทอาหรับและคำแปล 6,236 โองการ (13.96 MB)
 │   ├── quran_footnotes.json                # เชิงอรรถอธิบาย 7,337 ข้อ (4.15 MB)
 │   ├── quran_wbw_th_en.json                # คำแปลคำต่อคำ 83,665 คำ (31.58 MB)
-│   ├── quran_tafsir_mokhtasar.json         # ตัฟซีรย่อภาษาไทย 6,236 โองการ (5.70 MB)
-│   ├── quran_themes.json                   # ธีมเนื้อหา 1,085 ช่วง (0.87 MB)
+│   ├── quran_tafsir_mokhtasar.json         # ตัฟซีรย่อภาษาไทย 6,236 โองการ (5.68 MB)
+│   ├── quran_tafsir_tazkirul_th.json       # ตัฟซีร ตัซกีรุลกุรอาน (817) 1,952 ช่วง / 6,162 โองการ (6.70 MB)
+│   ├── quran_tafsir_ibn_kathir_th.json     # ตัฟซีร อิบนุ กะษีร (ฉบับย่อ, 169) 114 ซูเราะฮฺ / 1,896 ช่วง / 6,236 โองการ (29.62 MB)
+│   ├── quran_themes.json                   # ธีมเนื้อหา 1,085 ช่วง (0.89 MB)
 │   ├── quran_topics.json                   # หมวดหมู่และดัชนี 30 หัวข้อ (0.03 MB)
-│   └── quran_transparency_catalog.json     # บันทึกความโปร่งใส 1,654 รายการ (1.24 MB)
+│   └── quran_transparency_catalog.json     # บันทึกความโปร่งใส 1,674 รายการ (1.24 MB)
 ├── csv/                                    # ชุดข้อมูลตาราง CSV (Excel UTF-8 with BOM)
-│   ├── quran_transparency_catalog.csv      # บันทึกความโปร่งใส 1,654 แถว (0.91 MB)
+│   ├── quran_transparency_catalog.csv      # บันทึกความโปร่งใส 1,674 แถว (0.93 MB)
 │   ├── surahs.csv                          # ดัชนีซูเราะฮฺ 114 แถว (7.7 KB)
-│   └── quran_thai_translation.csv          # ตัวบทและคำแปล 6,236 แถว (7.38 MB)
+│   ├── quran_thai_translation.csv          # ตัวบทและคำแปล 6,236 แถว (7.37 MB)
+│   ├── quran_tafsir_tazkirul_th.csv        # ตัฟซีร ตัซกีรุลกุรอาน (817) 1,952 แถว (6.15 MB)
+│   └── quran_tafsir_ibn_kathir_th.csv      # ตัฟซีร อิบนุ กะษีร (ฉบับย่อ, 169) 1,896 แถว (25.49 MB)
 ├── sqlite/                                 # ฐานข้อมูล SQLite มาตรฐาน
-│   └── thai_quran_master.db                # ไฟล์ SQLite รวมทุกตาราง (40.8 MB)
+│   └── thai_quran_master.db                # ไฟล์ SQLite รวมทุกตาราง (83.01 MB)
 └── scripts/                                # สคริปต์ไปป์ไลน์
     ├── build_master_datasets.py            # สคริปต์สังเคราะห์ข้อมูลต้นทาง
     └── verify_master_datasets.py           # สคริปต์ตรวจความถูกต้อง 100%
@@ -179,7 +183,9 @@ python scripts/verify_master_datasets.py
 - **Total Verses:** 6,236 โองการ
 - **Total Words:** 83,665 คำ (WBW)
 - **Total Footnotes:** 7,337 รายการ
-- **Total Tafsir:** 6,236 โองการ
+- **Total Tafsir (Al-Mukhtasar):** 6,236 โองการ
+- **Total Tafsir Tazkirul Quran (`817`):** 1,952 ช่วง (6,162 โองการ)
+- **Total Tafsir Ibn Kathir (Abridged / ฉบับย่อ, `169`):** 114 ซูเราะฮฺ, 1,896 ช่วง, 6,236 โองการ
 - **Total Themes:** 1,085 ช่วง
 - **Total Transparency Records:** 1,654 รายการ
 

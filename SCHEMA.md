@@ -139,6 +139,26 @@ erDiagram
         int verse_id
         int passage_id FK
     }
+
+    TAFSIR_IBN_KATHIR_PASSAGES {
+        int id PK
+        text verse_range
+        int surah_id
+        int ayah_from
+        int ayah_to
+        text verses_json
+        text text_html
+        int block_count
+        int has_arabic_quotes
+        int has_editorial_note
+    }
+
+    TAFSIR_IBN_KATHIR_AYAHS {
+        text verse_key PK, FK
+        int surah_id
+        int verse_id
+        int passage_id FK
+    }
 ```
 
 ---
@@ -242,6 +262,11 @@ Thai translation of *Tazkirul Quran* (Quran Foundation ID `817`, Maulana Wahidud
 - `tafsir_tazkirul_passages`: `id`, `verse_range`, `surah_id`, `ayah_from`, `ayah_to`, `verses_json`, `text_plain`, `text_html`, `has_editorial_note`.
 - `tafsir_tazkirul_ayahs`: Junction index mapping each covered `verse_key` (`FK -> verses.verse_key`) to its `passage_id` (`FK -> tafsir_tazkirul_passages.id`).
 
+### 2.11 Tables: `tafsir_ibn_kathir_passages` (1,896 rows) & `tafsir_ibn_kathir_ayahs` (6,236 rows)
+Thai translation of **Tafsir Ibn Kathir (Abridged / ฉบับย่อ)** (Quran Foundation ID `169`), covering all 114 surahs and all 6,236 ayahs across 1,896 range-grouped commentary passages.
+- `tafsir_ibn_kathir_passages`: `id`, `verse_range`, `surah_id`, `ayah_from`, `ayah_to`, `verses_json`, `text_html` (canonical block-structured HTML preserving `<h1>`, `<h2>`, `<p class="ar" dir="rtl" lang="ar">`, and `<p>` blocks without duplicating `text_plain` so the unified SQLite DB stays under GitHub's 100 MB limit), `block_count`, `has_arabic_quotes`, `has_editorial_note`.
+- `tafsir_ibn_kathir_ayahs`: Junction index mapping each `verse_key` (`FK -> verses.verse_key`) to its `passage_id` (`FK -> tafsir_ibn_kathir_passages.id`).
+
 ---
 
 ## 3. JSON Data Formats (`json/`)
@@ -257,6 +282,7 @@ Each JSON file is formatted with UTF-8 encoding and 2-space indentation:
 7. `json/quran_topics.json`: Categories, topics, and verse mappings object.
 8. `json/quran_transparency_catalog.json` (1,654 items): The complete academic audit and revision catalog.
 9. `json/quran_tafsir_tazkirul_th.json` (1,952 passages / 6,162 mapped ayahs): Range-based Thai Tazkirul Quran commentary (`817`).
+10. `json/quran_tafsir_ibn_kathir_th.json` (1,896 passages / 6,236 mapped ayahs): Range-based Thai **Tafsir Ibn Kathir (Abridged / ฉบับย่อ)** (`169`), preserving structured `blocks` (`h1`, `h2`, `ar`, `p`) with Arabic quote blocks intact.
 
 ---
 
@@ -268,3 +294,4 @@ Encoded in `UTF-8 with BOM` (`utf-8-sig`) for seamless compatibility with Micros
 2. `csv/surahs.csv` (114 rows): Surah directory with verse counts and page indices.
 3. `csv/quran_thai_translation.csv` (6,236 rows): Tabular verse translations with Uthmani Arabic and English.
 4. `csv/quran_tafsir_tazkirul_th.csv` (1,952 rows): Tabular passage index of Thai Tazkirul Quran commentary (`817`).
+5. `csv/quran_tafsir_ibn_kathir_th.csv` (1,896 rows): Tabular passage index of Thai **Tafsir Ibn Kathir (Abridged / ฉบับย่อ)** (`169`) with plain-text paragraphs, `block_count`, and `has_arabic_quotes`.

@@ -33,6 +33,8 @@ EXPECTED_COUNTS = {
     "tafsir": 6236,
     "tafsir_tazkirul_passages": 1952,
     "tafsir_tazkirul_ayahs": 6162,
+    "tafsir_ibn_kathir_passages": 1896,
+    "tafsir_ibn_kathir_ayahs": 6236,
     "themes": 1085,
     "topic_categories": 5,
     "topics": 30,
@@ -108,6 +110,34 @@ def verify_sqlite():
         print(f"  Reason     : {tr[4]}")
         print(f"  Source     : {tr[5]}")
 
+    print("\nIbn Kathir (Abridged, 169) SQLite Validation:")
+    c.execute("SELECT COUNT(DISTINCT surah_id) FROM tafsir_ibn_kathir_passages")
+    ik_surahs = c.fetchone()[0]
+    c.execute("SELECT COUNT(*) FROM tafsir_ibn_kathir_passages WHERE LENGTH(TRIM(text_html)) = 0 OR block_count = 0")
+    ik_empty = c.fetchone()[0]
+    c.execute("SELECT verse_range, ayah_from, ayah_to, block_count, has_arabic_quotes FROM tafsir_ibn_kathir_passages WHERE surah_id = 102")
+    s102_rows = c.fetchall()
+    c.execute("SELECT verse_range, ayah_from, ayah_to, block_count, has_arabic_quotes FROM tafsir_ibn_kathir_passages WHERE surah_id = 105")
+    s105_rows = c.fetchall()
+
+    ik_checks = [
+        ("114/114 surahs covered", ik_surahs == 114, f"got {ik_surahs}"),
+        ("0 empty passages", ik_empty == 0, f"got {ik_empty}"),
+        ("Surah 102 (102:1-102:8, 74 blocks)", len(s102_rows) == 1 and s102_rows[0] == ("102:1-102:8", 1, 8, 74, 1), f"got {s102_rows}"),
+        ("Surah 105 (105:1-105:5, Al-Fil)", len(s105_rows) == 1 and s105_rows[0][:3] == ("105:1-105:5", 1, 5) and s105_rows[0][3] > 0, f"got {s105_rows}"),
+    ]
+    for label, ok, detail in ik_checks:
+        print(f"  {label:38s}: {'✓ OK' if ok else f'✗ FAIL ({detail})'}")
+        if not ok:
+            all_ok = False
+
+    db_size_mb = os.path.getsize(DB_PATH) / (1024 * 1024)
+    if db_size_mb >= 100.0:
+        print(f"  [FAIL] SQLite database size {db_size_mb:.2f} MB exceeds GitHub 100 MB limit!")
+        all_ok = False
+    else:
+        print(f"  {'GitHub <100 MB size check':38s}: ✓ OK ({db_size_mb:.2f} MB)")
+
     conn.close()
     return all_ok
 
@@ -123,6 +153,7 @@ def verify_json():
         "quran_wbw_th_en.json": 83665,
         "quran_tafsir_mokhtasar.json": 6236,
         "quran_tafsir_tazkirul_th.json": None,
+        "quran_tafsir_ibn_kathir_th.json": None,
         "quran_themes.json": 1085,
         "quran_transparency_catalog.json": 1674,
         "quran_topics.json": None  # Object with categories/topics/mappings
@@ -148,6 +179,35 @@ def verify_json():
             print(f"  {fname:32s}: {p_len:,} passages, {m_len:,} ayahs ({size_mb:5.2f} MB)  [{status}]")
             if not ok:
                 all_ok = False
+        elif fname == "quran_tafsir_ibn_kathir_th.json":
+            passages = data.get("passages", [])
+            a_map = data.get("ayah_to_passage", {})
+            p_len = len(passages)
+            m_len = len(a_map)
+            surah_set = {p.get("surah_id") for p in passages}
+            empty_p = sum(1 for p in passages if not p.get("blocks"))
+            ar_blocks = sum(1 for p in passages for b in p.get("blocks", []) if b.get("type") == "ar")
+            s102 = [p for p in passages if p.get("surah_id") == 102]
+            s105 = [p for p in passages if p.get("surah_id") == 105]
+            ok = (
+                p_len == 1896
+                and m_len == 6236
+                and len(surah_set) == 114
+                and empty_p == 0
+                and ar_blocks > 0
+                and size_mb < 100.0
+                and len(s102) == 1
+                and s102[0].get("verse_range") == "102:1-102:8"
+                and len(s102[0].get("blocks", [])) == 74
+                and len(s105) == 1
+                and s105[0].get("verse_range") == "105:1-105:5"
+                and len(s105[0].get("verses", [])) == 5
+                and len(s105[0].get("blocks", [])) > 0
+            )
+            status = "✓ OK" if ok else f"✗ MISMATCH (p={p_len}, m={m_len}, s={len(surah_set)}, empty={empty_p}, ar={ar_blocks})"
+            print(f"  {fname:32s}: {p_len:,} passages, {m_len:,} ayahs, {ar_blocks:,} ar blocks ({size_mb:5.2f} MB)  [{status}]")
+            if not ok:
+                all_ok = False
         elif expected_count is not None:
             actual = len(data)
             status = "✓ OK" if actual == expected_count else f"✗ MISMATCH (expected {expected_count})"
@@ -171,6 +231,7 @@ def verify_csv():
         "quran_thai_translation.csv": 6236,
         "quran_transparency_catalog.csv": 1674,
         "quran_tafsir_tazkirul_th.csv": 1952,
+        "quran_tafsir_ibn_kathir_th.csv": 1896,
     }
 
     all_ok = True
@@ -192,6 +253,20 @@ def verify_csv():
         print(f"  {fname:32s}: {actual:6,d} rows ({size_kb:6.1f} KB)  [{status}]")
         if actual != expected_count:
             all_ok = False
+
+        if fname == "quran_tafsir_ibn_kathir_th.csv":
+            idx_vr = header.index("verse_range")
+            idx_surah = header.index("surah_id")
+            idx_text = header.index("text_plain")
+            surahs_csv = {int(r[idx_surah]) for r in rows}
+            empty_csv = sum(1 for r in rows if not r[idx_text].strip())
+            vrs = {r[idx_vr] for r in rows}
+            if len(surahs_csv) != 114 or empty_csv != 0 or "102:1-102:8" not in vrs or "105:1-105:5" not in vrs:
+                print(f"    [FAIL] Ibn Kathir CSV semantic check failed (surahs={len(surahs_csv)}, empty={empty_csv})")
+                all_ok = False
+            if os.path.getsize(fpath) / (1024 * 1024) >= 100.0:
+                print("    [FAIL] Ibn Kathir CSV exceeds GitHub 100 MB limit!")
+                all_ok = False
 
     return all_ok
 
